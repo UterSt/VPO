@@ -1,0 +1,1812 @@
+{
+  "info": {
+    "name": "Wordition Lab 4 - all API endpoints and security",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Isolated local lab environment only. Token linking and cookie jar; no credentials or issued tokens are exported. MyMemory is a local HTTP fixture."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:5099"
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "if (!pm.collectionVariables.get('loginA')) {const id=Date.now().toString(36); pm.collectionVariables.set('loginA','pm'+id+'a');pm.collectionVariables.set('loginB','pm'+id+'b');}"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "API-01 register A",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/register",
+        "description": "API-01; requirements: FR-01; expected HTTP 200.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginA}}\", \"password\": \"LabPassword123!\", \"email\": {\"value\": \"a@example.test\"}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-02 duplicate login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/register",
+        "description": "API-02; requirements: FR-02, FR-27; expected HTTP 409.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginA}}\", \"password\": \"LabPassword123!\", \"email\": {\"value\": \"a@example.test\"}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 409', () => pm.response.to.have.status(409));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-03 invalid registration",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/register",
+        "description": "API-03; requirements: FR-01, FR-27; expected HTTP 400.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"ab\", \"password\": \"short\", \"email\": {\"value\": \"invalid\"}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-04 wrong password",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "description": "API-04; requirements: FR-03; expected HTTP 401.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginA}}\", \"password\": \"WrongPassword!\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-05 login A and link JWT",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "description": "API-05; requirements: FR-03, NFR-02; expected HTTP 200.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginA}}\", \"password\": \"LabPassword123!\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code === 200) { pm.collectionVariables.set('tokenA', pm.response.text().trim().split(String.fromCharCode(34)).join('')); }",
+              "pm.test('JWT structure',()=>pm.expect(pm.response.text().trim().split(String.fromCharCode(34)).join('').split('.')).to.have.length(3)); pm.test('HttpOnly cookie',()=>pm.expect(pm.response.headers.get('Set-Cookie').toLowerCase()).to.include('httponly'));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-06 refresh rotates session",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/auth/refresh",
+        "description": "API-06; requirements: FR-04; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code === 200) { pm.collectionVariables.set('tokenA', pm.response.text().trim().split(String.fromCharCode(34)).join('')); }",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-07 logout",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/auth/logout",
+        "description": "API-07; requirements: FR-05; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-08 refresh after logout",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/auth/refresh",
+        "description": "API-08; requirements: FR-04, FR-05; expected HTTP 401."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-09 login again for CRUD",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "description": "API-09; requirements: FR-03; expected HTTP 200.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginA}}\", \"password\": \"LabPassword123!\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code === 200) { pm.collectionVariables.set('tokenA', pm.response.text().trim().split(String.fromCharCode(34)).join('')); }",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-10 anonymous cards",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/cards",
+        "description": "API-10; requirements: FR-06; expected HTTP 401."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-11 anonymous texts/all",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/texts/all",
+        "description": "API-11; requirements: FR-06; expected HTTP 401."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-12 anonymous decks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/decks",
+        "description": "API-12; requirements: FR-06; expected HTTP 401."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-13 anonymous translation",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v1/translation?Word=hello&OriginalLanguage=1&TargetLanguage=0",
+        "description": "API-13; requirements: FR-06; expected HTTP 401."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 401', () => pm.response.to.have.status(401));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-14 create own deck",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks",
+        "description": "API-14; requirements: FR-07; expected HTTP 201.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Postman deck\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+              "if (pm.response.code === 201) { pm.collectionVariables.set('deckA', pm.response.json()); }",
+              "pm.test('GUID and Location',()=>{pm.expect(pm.response.json()).to.match(/^[0-9a-f-]{36}$/i);pm.expect(pm.response.headers.get('Location')).to.include(pm.response.json());});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-15 list decks",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks",
+        "description": "API-15; requirements: FR-08; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Own deck in array',()=>pm.expect(pm.response.json().some(x=>x.id===pm.collectionVariables.get('deckA'))).to.eql(true));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-16 read deck",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}",
+        "description": "API-16; requirements: FR-08; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Deck fields',()=>{const x=pm.response.json();pm.expect(x.name).to.eql('Postman deck');pm.expect(x.countAllCards).to.eql(0);});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-17 empty deck name",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks",
+        "description": "API-17; requirements: FR-07; expected HTTP 400.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-18 create text via multipart",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts",
+        "description": "API-18; requirements: FR-10; expected HTTP 201.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Title",
+              "value": "Reading",
+              "type": "text"
+            },
+            {
+              "key": "Text",
+              "value": "Hello world!",
+              "type": "text"
+            },
+            {
+              "key": "Language",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "IsPublic",
+              "value": "false",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+              "if (pm.response.code === 201) { const x=pm.response.json();pm.collectionVariables.set('textA',x.id);pm.collectionVariables.set('createdAt',x.createdAt); }",
+              "pm.test('Text structure and values',()=>{const x=pm.response.json();pm.expect(x.title).to.eql('Reading');pm.expect(x.id).to.be.a('string');pm.expect(x.createdAt).to.be.a('string');});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-19 list texts",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/all",
+        "description": "API-19; requirements: FR-14; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Own text present',()=>pm.expect(pm.response.json().some(x=>x.id===pm.collectionVariables.get('textA'))).to.eql(true));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-20 read tokens",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-20; requirements: FR-13, FR-14; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Tokens reconstruct content',()=>{const x=pm.response.json();pm.expect(x.tokens).to.be.an('array');pm.expect(x.tokens.map(t=>t.content).join('')).to.eql('Hello world!');});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-21 edit text",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-21; requirements: FR-15; expected HTTP 200.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Title",
+              "value": "Updated",
+              "type": "text"
+            },
+            {
+              "key": "Text",
+              "value": "Hello again!",
+              "type": "text"
+            },
+            {
+              "key": "Language",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "IsPublic",
+              "value": "false",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-22 read changed text",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-22; requirements: FR-15; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Changed fields and immutable creation date',()=>{const x=pm.response.json();pm.expect(x.title).to.eql('Updated');pm.expect(Date.parse(x.createdAt)).to.eql(Date.parse(pm.collectionVariables.get('createdAt')));});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-23 empty text title",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts",
+        "description": "API-23; requirements: FR-10, FR-27; expected HTTP 400.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Title",
+              "value": "",
+              "type": "text"
+            },
+            {
+              "key": "Text",
+              "value": "Hello world!",
+              "type": "text"
+            },
+            {
+              "key": "Language",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "IsPublic",
+              "value": "false",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-24 create card",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards",
+        "description": "API-24; requirements: FR-16, FR-17; expected HTTP 201.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"deckId\": \"{{deckA}}\", \"word\": \"hello\", \"translation\": \"привет\", \"sourceLanguage\": 1, \"translationLanguage\": 0, \"contextSentence\": \"Hello world!\", \"definition\": \"greeting\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+              "if (pm.response.code === 201) { pm.collectionVariables.set('cardA',pm.response.json().id); }",
+              "pm.test('Initial card values',()=>{const x=pm.response.json();pm.expect(x.state).to.eql(1);pm.expect(x.lastReviewedAt).to.eql(null);pm.expect(x.word).to.eql('hello');pm.expect(x.translation).to.eql('привет');pm.expect(x.intervals).to.have.all.keys('again','hard','good','easy');});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-25 list own cards",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards",
+        "description": "API-25; requirements: FR-18; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Array contains own card',()=>pm.expect(pm.response.json().some(x=>x.id===pm.collectionVariables.get('cardA'))).to.eql(true));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-26 read card",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-26; requirements: FR-18; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Card fields',()=>{const x=pm.response.json();pm.expect(x.id).to.eql(pm.collectionVariables.get('cardA'));pm.expect(x.deckId).to.eql(pm.collectionVariables.get('deckA'));});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-27 cards in selected deck",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}/cards",
+        "description": "API-27; requirements: FR-18; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Selected deck only',()=>pm.response.json().forEach(x=>pm.expect(x.deckId).to.eql(pm.collectionVariables.get('deckA'))));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-28 due queue",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}/cards/due",
+        "description": "API-28; requirements: FR-19; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Due card included',()=>pm.expect(pm.response.json().some(x=>x.id===pm.collectionVariables.get('cardA'))).to.eql(true));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-29 edit card",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-29; requirements: FR-20; expected HTTP 204.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"deckId\": \"{{deckA}}\", \"word\": \"world\", \"translation\": \"мир\", \"sourceLanguage\": 1, \"translationLanguage\": 0, \"contextSentence\": \"Hello world!\", \"definition\": \"greeting\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 204', () => pm.response.to.have.status(204));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-30 valid Easy review",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}/review",
+        "description": "API-30; requirements: FR-22, FR-23; expected HTTP 200.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"rating\": 4, \"reviewDuration\": 100}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Review state and timestamp',()=>{const x=pm.response.json();pm.expect(x.state).to.eql(2);pm.expect(x.lastReviewedAt).to.be.a('string');});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-31 invalid review",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}/review",
+        "description": "API-31; requirements: FR-22, FR-27; expected HTTP 400.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"rating\": 3, \"reviewDuration\": -1}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-32 long word",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards",
+        "description": "API-32; requirements: FR-16, FR-27; expected HTTP 400.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"deckId\": \"{{deckA}}\", \"word\": \"aaaaaaaaaaaaaaaaaaaaa\", \"translation\": \"привет\", \"sourceLanguage\": 1, \"translationLanguage\": 0, \"contextSentence\": \"Hello world!\", \"definition\": \"greeting\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-33 translation",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/translation?Word=hello&OriginalLanguage=1&TargetLanguage=0",
+        "description": "API-33; requirements: FR-25; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('Translation fields and value',()=>{const x=pm.response.json();pm.expect(x).to.have.all.keys('translation','definition','wordType');pm.expect(x.translation).to.eql('привет');});",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-34 provider error",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/translation?Word=provider-failure&OriginalLanguage=1&TargetLanguage=0",
+        "description": "API-34; requirements: FR-26; expected HTTP 502."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 502', () => pm.response.to.have.status(502));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-35 unknown endpoint",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/no-such-resource",
+        "description": "API-35; requirements: FR-27; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-36 missing card",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/00000000-0000-0000-0000-000000000001",
+        "description": "API-36; requirements: FR-18, FR-27; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-37 malformed GUID",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/not-a-guid",
+        "description": "API-37; requirements: FR-27; expected HTTP 400."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 400', () => pm.response.to.have.status(400));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-38 register B",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/register",
+        "description": "API-38; requirements: FR-01; expected HTTP 200.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginB}}\", \"password\": \"LabPassword123!\", \"email\": {\"value\": \"a@example.test\"}}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-39 login B",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "description": "API-39; requirements: FR-03; expected HTTP 200.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"login\": \"{{loginB}}\", \"password\": \"LabPassword123!\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code === 200) { pm.collectionVariables.set('tokenB',pm.response.text().trim().split(String.fromCharCode(34)).join('')); }",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-40 B creates deck",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks",
+        "description": "API-40; requirements: FR-07; expected HTTP 201.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Private B\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 201', () => pm.response.to.have.status(201));",
+              "if (pm.response.code === 201) { pm.collectionVariables.set('deckB',pm.response.json()); }",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-41 IDOR GET /cards/{{cardA}}",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-41; requirements: FR-18, NFR-01; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-42 IDOR PUT /cards/{{cardA}}",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-42; requirements: FR-20, NFR-01; expected HTTP 404.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"deckId\": \"{{deckA}}\", \"word\": \"hello\", \"translation\": \"привет\", \"sourceLanguage\": 1, \"translationLanguage\": 0, \"contextSentence\": \"Hello world!\", \"definition\": \"greeting\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-43 IDOR DELETE /cards/{{cardA}}",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-43; requirements: FR-21, NFR-01; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-44 IDOR PUT /cards/{{cardA}}/review",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}/review",
+        "description": "API-44; requirements: FR-23, NFR-01; expected HTTP 404.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"rating\": 4, \"reviewDuration\": 1}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-45 IDOR GET /decks/{{deckA}}",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}",
+        "description": "API-45; requirements: FR-08, NFR-01; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-46 IDOR DELETE /decks/{{deckA}}",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}",
+        "description": "API-46; requirements: FR-09, NFR-01; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-47 IDOR GET /texts/{{textA}}",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-47; requirements: FR-14, NFR-01; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-48 IDOR PUT /texts/{{textA}}",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-48; requirements: FR-15, NFR-01; expected HTTP 404.",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Title",
+              "value": "Reading",
+              "type": "text"
+            },
+            {
+              "key": "Text",
+              "value": "Hello world!",
+              "type": "text"
+            },
+            {
+              "key": "Language",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "IsPublic",
+              "value": "false",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-49 IDOR DELETE /texts/{{textA}}",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-49; requirements: FR-15, NFR-01; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-50 foreign card absent from B list",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenB}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards",
+        "description": "API-50; requirements: FR-18, NFR-01; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "pm.test('No foreign card',()=>pm.expect(pm.response.json().some(x=>x.id===pm.collectionVariables.get('cardA'))).to.eql(false));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-51 move into foreign deck",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-51; requirements: FR-20, NFR-01; expected HTTP 404.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"deckId\": \"{{deckB}}\", \"word\": \"hello\", \"translation\": \"привет\", \"sourceLanguage\": 1, \"translationLanguage\": 0, \"contextSentence\": \"Hello world!\", \"definition\": \"greeting\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-52 delete own card",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-52; requirements: FR-21; expected HTTP 204."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 204', () => pm.response.to.have.status(204));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-53 deleted card absent",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/cards/{{cardA}}",
+        "description": "API-53; requirements: FR-21; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-54 delete own text",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-54; requirements: FR-15; expected HTTP 200."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 200', () => pm.response.to.have.status(200));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-55 deleted text absent",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/texts/{{textA}}",
+        "description": "API-55; requirements: FR-15; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-56 delete own deck",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}",
+        "description": "API-56; requirements: FR-09; expected HTTP 204."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 204', () => pm.response.to.have.status(204));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "API-57 deleted deck absent",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{tokenA}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v1/decks/{{deckA}}",
+        "description": "API-57; requirements: FR-09; expected HTTP 404."
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('HTTP 404', () => pm.response.to.have.status(404));",
+              "if (pm.response.code >= 400) { pm.test('No internal details in error response', () => pm.expect(pm.response.text()).not.to.match(/at Wordition\\.|NpgsqlException|\\bSELECT\\b|INSERT INTO|[A-Z]:\\\\|StackTrace/i)); }"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

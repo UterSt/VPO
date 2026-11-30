@@ -1,0 +1,26 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+actor "Гость" as Guest
+actor "Учащийся" as Student
+actor "MyMemory" as Provider
+rectangle "Wordition API" {
+  usecase "UC-01\nРегистрация и вход" as UC1
+  usecase "UC-02\nПродление сеанса и выход" as UC2
+  usecase "UC-03\nУправление текстами и чтение" as UC3
+  usecase "UC-04\nПолучение перевода" as UC4
+  usecase "UC-05\nУправление колодами" as UC5
+  usecase "UC-06\nУправление карточками" as UC6
+  usecase "UC-07\nПовторение лексики" as UC7
+  usecase "UC-08\nДоступ к личным данным" as UC8
+}
+Guest -- UC1
+Student -- UC2
+Student -- UC3
+Student -- UC4
+Student -- UC5
+Student -- UC6
+Student -- UC7
+Student -- UC8
+Provider -- UC4
+@enduml

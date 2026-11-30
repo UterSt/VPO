@@ -1,0 +1,138 @@
+{
+  "recorded": "2026-11-29T20:21:26.554Z",
+  "rows": [
+    {
+      "browser": "Chromium",
+      "hover": {
+        "property": "opacity",
+        "before": "1",
+        "after": "0.991476",
+        "changed": true
+      },
+      "label_focus": true,
+      "fields_aligned": true,
+      "dashboard_grid_aligned": true,
+      "fields": [
+        {
+          "x": 561,
+          "width": 318,
+          "height": 40
+        },
+        {
+          "x": 561,
+          "width": 318,
+          "height": 40
+        }
+      ],
+      "boxes": [
+        {
+          "x": 536,
+          "y": 125.34496307373047,
+          "width": 194.65625,
+          "height": 90.00000762939453
+        },
+        {
+          "x": 742.65625,
+          "y": 125.34496307373047,
+          "width": 194.671875,
+          "height": 90.00000762939453
+        },
+        {
+          "x": 949.328125,
+          "y": 125.34496307373047,
+          "width": 194.671875,
+          "height": 90.00000762939453
+        }
+      ]
+    },
+    {
+      "browser": "Firefox",
+      "hover": {
+        "property": "opacity",
+        "before": "1",
+        "after": "0.946727",
+        "changed": true
+      },
+      "label_focus": true,
+      "fields_aligned": true,
+      "dashboard_grid_aligned": true,
+      "fields": [
+        {
+          "x": 561,
+          "width": 318,
+          "height": 40
+        },
+        {
+          "x": 561,
+          "width": 318,
+          "height": 40
+        }
+      ],
+      "boxes": [
+        {
+          "x": 536,
+          "y": 126,
+          "width": 194.6666717529297,
+          "height": 90
+        },
+        {
+          "x": 742.6666870117188,
+          "y": 126,
+          "width": 194.66665649414062,
+          "height": 90
+        },
+        {
+          "x": 949.3333129882812,
+          "y": 126,
+          "width": 194.6666717529297,
+          "height": 90
+        }
+      ]
+    },
+    {
+      "browser": "WebKit",
+      "hover": {
+        "property": "opacity",
+        "before": "1",
+        "after": "0.984839",
+        "changed": true
+      },
+      "label_focus": true,
+      "fields_aligned": true,
+      "dashboard_grid_aligned": true,
+      "fields": [
+        {
+          "x": 561,
+          "width": 318,
+          "height": 40
+        },
+        {
+          "x": 561,
+          "width": 318,
+          "height": 40
+        }
+      ],
+      "boxes": [
+        {
+          "x": 536,
+          "y": 124.56707000732422,
+          "width": 194.65625,
+          "height": 90.00000762939453
+        },
+        {
+          "x": 742.65625,
+          "y": 124.56707000732422,
+          "width": 194.671875,
+          "height": 90.00000762939453
+        },
+        {
+          "x": 949.328125,
+          "y": 124.56707000732422,
+          "width": 194.65625,
+          "height": 90.00000762939453
+        }
+      ]
+    }
+  ],
+  "note": "Real computed styles and bounding boxes; no fixed sleeps. SVG icons only, no photo text-wrapping fixture."
+}

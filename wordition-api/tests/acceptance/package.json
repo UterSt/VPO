@@ -1,0 +1,13 @@
+{
+  "name": "wordition-acceptance-tests",
+  "private": true,
+  "scripts": {
+    "ui": "playwright test",
+    "ui:report": "playwright show-report",
+    "postman": "node run-postman.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "newman": "^6.2.1"
+  }
+}

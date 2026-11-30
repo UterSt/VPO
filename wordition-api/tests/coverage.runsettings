@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="XPlat Code Coverage">
+        <Configuration>
+          <Format>cobertura</Format>
+          <Include>[Wordition.API]*,[Wordition.Application]*,[Wordition.Infrastructure]*,[Wordition.Domain]*</Include>
+          <ExcludeByFile>**/Migrations/**,**/obj/**,**/Program.cs,**/OpenApi/**</ExcludeByFile>
+          <!-- Do not exclude CompilerGeneratedAttribute: async state machines contain
+               the application's authored business logic and must remain measured. -->
+          <ExcludeByAttribute>GeneratedCodeAttribute</ExcludeByAttribute>
+          <IncludeTestAssembly>false</IncludeTestAssembly>
+          <SingleHit>false</SingleHit>
+          <UseSourceLink>false</UseSourceLink>
+        </Configuration>
+      </DataCollector>
+    </DataCollectors>
+  </DataCollectionRunSettings>
+</RunSettings>

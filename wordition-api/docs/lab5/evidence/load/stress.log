@@ -1,0 +1,46 @@
+[2026-11-30 16:17:44,951] NOVA-LAPTOP/INFO/locust.main: Starting Locust 2.47.0
+[2026-11-30 16:17:44,951] NOVA-LAPTOP/INFO/locust.runners: Shape test starting.
+[2026-11-30 16:17:44,951] NOVA-LAPTOP/INFO/locust.runners: Shape worker starting
+[2026-11-30 16:17:44,951] NOVA-LAPTOP/INFO/locust.runners: Shape test updating to 50 users at 20.00 spawn rate
+[2026-11-30 16:17:44,951] NOVA-LAPTOP/INFO/locust.runners: Ramping to 50 users at a rate of 20.00 per second
+[2026-11-30 16:17:47,021] NOVA-LAPTOP/INFO/locust.runners: All users spawned: {"Student": 50} (50 total users)
+[2026-11-30 16:18:15,264] NOVA-LAPTOP/INFO/locust.runners: Shape test updating to 100 users at 20.00 spawn rate
+[2026-11-30 16:18:15,264] NOVA-LAPTOP/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-11-30 16:18:17,360] NOVA-LAPTOP/INFO/locust.runners: All users spawned: {"Student": 100} (100 total users)
+[2026-11-30 16:18:50,653] NOVA-LAPTOP/INFO/locust.runners: Shape test updating to 200 users at 20.00 spawn rate
+[2026-11-30 16:18:50,653] NOVA-LAPTOP/INFO/locust.runners: Ramping to 200 users at a rate of 20.00 per second
+[2026-11-30 16:18:54,798] NOVA-LAPTOP/INFO/locust.runners: All users spawned: {"Student": 200} (200 total users)
+[2026-11-30 16:19:30,069] NOVA-LAPTOP/INFO/locust.runners: Shape test updating to 400 users at 20.00 spawn rate
+[2026-11-30 16:19:30,069] NOVA-LAPTOP/INFO/locust.runners: Ramping to 400 users at a rate of 20.00 per second
+[2026-11-30 16:19:39,679] NOVA-LAPTOP/INFO/locust.runners: All users spawned: {"Student": 400} (400 total users)
+[2026-11-30 16:19:49,100] NOVA-LAPTOP/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-11-30 16:19:49,100] NOVA-LAPTOP/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-11-30 16:20:07,268] NOVA-LAPTOP/INFO/locust.runners: All users spawned: {"Student": 20} (20 total users)
+[2026-11-30 16:20:47,902] NOVA-LAPTOP/INFO/locust.runners: Shape test stopping
+[2026-11-30 16:20:48,218] NOVA-LAPTOP/INFO/locust.main: Shape test completed, shutting down
+[2026-11-30 16:20:48,281] NOVA-LAPTOP/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+DELETE   DELETE text/{id}                                                                1654     0(0.00%) |     71       2    1994      5 |    9.03        0.00
+GET      GET card/{id}                                                                   3406     0(0.00%) |     92       2    2122      6 |   18.59        0.00
+GET      GET cards                                                                       6702     0(0.00%) |     94       2    2156      6 |   36.57        0.00
+GET      GET deck/{id}/due                                                               3314     0(0.00%) |     95       2    2103      6 |   18.08        0.00
+GET      GET texts                                                                       3376     0(0.00%) |     94       2    2753      5 |   18.42        0.00
+POST     POST text                                                                       1654     0(0.00%) |     79       2    2096      6 |    9.03        0.00
+PUT      PUT card/{id}/review                                                            1693     0(0.00%) |    102       4    2022      9 |    9.24        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     21799     0(0.00%) |     92       2    2753      6 |  118.95        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+DELETE   DELETE text/{id}                                                                        5      6      8      9     30    430   1200   1500   1900   2000   2000   1654
+GET      GET card/{id}                                                                           6      8      9     11    210    650   1400   1600   2000   2100   2100   3406
+GET      GET cards                                                                               6      8      9     11    210    730   1400   1600   2000   2200   2200   6702
+GET      GET deck/{id}/due                                                                       6      8     10     11    230    790   1400   1700   2000   2100   2100   3314
+GET      GET texts                                                                               5      6      8      9    220    660   1400   1700   2000   2800   2800   3376
+POST     POST text                                                                               6      7      8     10     50    500   1200   1700   2100   2100   2100   1654
+PUT      PUT card/{id}/review                                                                    9     11     13     15    270    830   1400   1600   2000   2000   2000   1693
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              6      8      9     11    190    690   1400   1600   2000   2200   2800  21799
+

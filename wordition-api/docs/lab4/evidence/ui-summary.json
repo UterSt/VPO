@@ -1,0 +1,986 @@
+{
+  "projects": [
+    "Chromium",
+    "Firefox",
+    "WebKit",
+    "Mobile-Chromium"
+  ],
+  "cases": [
+    {
+      "id": "UI-01",
+      "name": "UI-01 [FR-06] direct protected URL without authentication",
+      "project": "Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-06"
+      ],
+      "duration_ms": 2693,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-01",
+      "name": "UI-01 [FR-06] direct protected URL without authentication",
+      "project": "Firefox",
+      "status": "passed",
+      "requirements": [
+        "FR-06"
+      ],
+      "duration_ms": 4134,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-01",
+      "name": "UI-01 [FR-06] direct protected URL without authentication",
+      "project": "WebKit",
+      "status": "passed",
+      "requirements": [
+        "FR-06"
+      ],
+      "duration_ms": 2306,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-01",
+      "name": "UI-01 [FR-06] direct protected URL without authentication",
+      "project": "Mobile-Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-06"
+      ],
+      "duration_ms": 1516,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-02",
+      "name": "UI-02 [FR-01 FR-03] register and login through UI",
+      "project": "Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-01",
+        "FR-03"
+      ],
+      "duration_ms": 2389,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-02",
+      "name": "UI-02 [FR-01 FR-03] register and login through UI",
+      "project": "Firefox",
+      "status": "passed",
+      "requirements": [
+        "FR-01",
+        "FR-03"
+      ],
+      "duration_ms": 5202,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-02",
+      "name": "UI-02 [FR-01 FR-03] register and login through UI",
+      "project": "WebKit",
+      "status": "passed",
+      "requirements": [
+        "FR-01",
+        "FR-03"
+      ],
+      "duration_ms": 3443,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-02",
+      "name": "UI-02 [FR-01 FR-03] register and login through UI",
+      "project": "Mobile-Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-01",
+        "FR-03"
+      ],
+      "duration_ms": 2344,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9hbGwiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        }
+      ]
+    },
+    {
+      "id": "UI-03",
+      "name": "UI-03 [NFR-11] form focus, link, button and favicon",
+      "project": "Chromium",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 1940,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/image\\//\u001b[39m\nReceived string:  \u001b[31m\"text/html\"\u001b[39m\n\n  46 |   const icon=await request.get(new URL(favicon,page.url()).href);\n  47 |   expect(icon.status()).toBe(200);\n> 48 |   expect(icon.headers()['content-type']).toMatch(/image\\//);\n     |                                          ^\n  49 | });\n  50 | test('UI-04 [NFR-11] widths and page scale without clipping',async({page,browserName})=>{\n  51 |   for(const width of [375,768,1440]) {\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:48:42"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-03",
+      "name": "UI-03 [NFR-11] form focus, link, button and favicon",
+      "project": "Firefox",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 4232,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/image\\//\u001b[39m\nReceived string:  \u001b[31m\"text/html\"\u001b[39m\n\n  46 |   const icon=await request.get(new URL(favicon,page.url()).href);\n  47 |   expect(icon.status()).toBe(200);\n> 48 |   expect(icon.headers()['content-type']).toMatch(/image\\//);\n     |                                          ^\n  49 | });\n  50 | test('UI-04 [NFR-11] widths and page scale without clipping',async({page,browserName})=>{\n  51 |   for(const width of [375,768,1440]) {\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:48:42"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-Firefox\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-Firefox\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-03",
+      "name": "UI-03 [NFR-11] form focus, link, button and favicon",
+      "project": "WebKit",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 2635,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/image\\//\u001b[39m\nReceived string:  \u001b[31m\"text/html\"\u001b[39m\n\n  46 |   const icon=await request.get(new URL(favicon,page.url()).href);\n  47 |   expect(icon.status()).toBe(200);\n> 48 |   expect(icon.headers()['content-type']).toMatch(/image\\//);\n     |                                          ^\n  49 | });\n  50 | test('UI-04 [NFR-11] widths and page scale without clipping',async({page,browserName})=>{\n  51 |   for(const width of [375,768,1440]) {\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:48:42"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-WebKit\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-WebKit\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-03",
+      "name": "UI-03 [NFR-11] form focus, link, button and favicon",
+      "project": "Mobile-Chromium",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 2192,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoMatch\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected pattern: \u001b[32m/image\\//\u001b[39m\nReceived string:  \u001b[31m\"text/html\"\u001b[39m\n\n  46 |   const icon=await request.get(new URL(favicon,page.url()).href);\n  47 |   expect(icon.status()).toBe(200);\n> 48 |   expect(icon.headers()['content-type']).toMatch(/image\\//);\n     |                                          ^\n  49 | });\n  50 | test('UI-04 [NFR-11] widths and page scale without clipping',async({page,browserName})=>{\n  51 |   for(const width of [375,768,1440]) {\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:48:42"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-Mobile-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-03-NFR-11-be9aa-cus-link-button-and-favicon-Mobile-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-04",
+      "name": "UI-04 [NFR-11] widths and page scale without clipping",
+      "project": "Chromium",
+      "status": "passed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 1824,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogWwogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxLndvZmYyIiwKICAgICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiCiAgICB9LAogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxLndvZmYyIiwKICAgICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiCiAgICB9CiAgXQp9"
+        }
+      ]
+    },
+    {
+      "id": "UI-04",
+      "name": "UI-04 [NFR-11] widths and page scale without clipping",
+      "project": "Firefox",
+      "status": "passed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 6965,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-04",
+      "name": "UI-04 [NFR-11] widths and page scale without clipping",
+      "project": "WebKit",
+      "status": "passed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 3259,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogWwogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxVVlMa253LndvZmYyIiwKICAgICAgImVycm9yIjogIkxvYWQgcmVxdWVzdCBjYW5jZWxsZWQiCiAgICB9CiAgXQp9"
+        }
+      ]
+    },
+    {
+      "id": "UI-04",
+      "name": "UI-04 [NFR-11] widths and page scale without clipping",
+      "project": "Mobile-Chromium",
+      "status": "passed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 1765,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogW10sCiAgImZhaWx1cmVzIjogWwogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxVVlMa253LndvZmYyIiwKICAgICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiCiAgICB9LAogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxVVlMa253LndvZmYyIiwKICAgICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiCiAgICB9CiAgXQp9"
+        }
+      ]
+    },
+    {
+      "id": "UI-05",
+      "name": "UI-05 [NFR-11] logo is a home link",
+      "project": "Chromium",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 8857,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Wordition/i })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: /Wordition/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Wordition/i })\u001b[22m\n\n\n  66 | test('UI-05 [NFR-11] logo is a home link',async({page,request})=>{\n  67 |   await signedIn(page,request);await page.goto('/texts');\n> 68 |   const logo=page.getByRole('link',{name:/Wordition/i});await expect(logo).toBeVisible();await logo.click();await expect(page).toHaveURL('http://127.0.0.1:4173/');\n     |                                                                            ^\n  69 | });\n  70 | test('UI-06 [FR-14 NFR-11] empty text list and navigation',async({page,request})=>{\n  71 |   await signedIn(page,request);const texts=new TextsPage(page);await texts.open();await expect(texts.items).toHaveCount(0);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:68:76"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiLAogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIgogIF0sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvYWxsIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-05",
+      "name": "UI-05 [NFR-11] logo is a home link",
+      "project": "Firefox",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 10481,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Wordition/i })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: /Wordition/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Wordition/i })\u001b[22m\n\n\n  66 | test('UI-05 [NFR-11] logo is a home link',async({page,request})=>{\n  67 |   await signedIn(page,request);await page.goto('/texts');\n> 68 |   const logo=page.getByRole('link',{name:/Wordition/i});await expect(logo).toBeVisible();await logo.click();await expect(page).toHaveURL('http://127.0.0.1:4173/');\n     |                                                                            ^\n  69 | });\n  70 | test('UI-06 [FR-14 NFR-11] empty text list and navigation',async({page,request})=>{\n  71 |   await signedIn(page,request);const texts=new TextsPage(page);await texts.open();await expect(texts.items).toHaveCount(0);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:68:76"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-Firefox\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-Firefox\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-05",
+      "name": "UI-05 [NFR-11] logo is a home link",
+      "project": "WebKit",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 9308,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Wordition/i })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: /Wordition/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Wordition/i })\u001b[22m\n\n\n  66 | test('UI-05 [NFR-11] logo is a home link',async({page,request})=>{\n  67 |   await signedIn(page,request);await page.goto('/texts');\n> 68 |   const logo=page.getByRole('link',{name:/Wordition/i});await expect(logo).toBeVisible();await logo.click();await expect(page).toHaveURL('http://127.0.0.1:4173/');\n     |                                                                            ^\n  69 | });\n  70 | test('UI-06 [FR-14 NFR-11] empty text list and navigation',async({page,request})=>{\n  71 |   await signedIn(page,request);const texts=new TextsPage(page);await texts.open();await expect(texts.items).toHaveCount(0);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:68:76"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-WebKit\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-WebKit\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-05",
+      "name": "UI-05 [NFR-11] logo is a home link",
+      "project": "Mobile-Chromium",
+      "status": "failed",
+      "requirements": [
+        "NFR-11"
+      ],
+      "duration_ms": 8911,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('link', { name: /Wordition/i })\nExpected: visible\nTimeout: 7000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('link', { name: /Wordition/i }) with timeout 7000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('link', { name: /Wordition/i })\u001b[22m\n\n\n  66 | test('UI-05 [NFR-11] logo is a home link',async({page,request})=>{\n  67 |   await signedIn(page,request);await page.goto('/texts');\n> 68 |   const logo=page.getByRole('link',{name:/Wordition/i});await expect(logo).toBeVisible();await logo.click();await expect(page).toHaveURL('http://127.0.0.1:4173/');\n     |                                                                            ^\n  69 | });\n  70 | test('UI-06 [FR-14 NFR-11] empty text list and navigation',async({page,request})=>{\n  71 |   await signedIn(page,request);const texts=new TextsPage(page);await texts.open();await expect(texts.items).toHaveCount(0);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:68:76"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-Mobile-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-05-NFR-11-logo-is-a-home-link-Mobile-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-06",
+      "name": "UI-06 [FR-14 NFR-11] empty text list and navigation",
+      "project": "Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 2171,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiCiAgXSwKICAicmVxdWVzdHMiOiBbCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvYWxsIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        }
+      ]
+    },
+    {
+      "id": "UI-06",
+      "name": "UI-06 [FR-14 NFR-11] empty text list and navigation",
+      "project": "Firefox",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 6890,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        }
+      ]
+    },
+    {
+      "id": "UI-06",
+      "name": "UI-06 [FR-14 NFR-11] empty text list and navigation",
+      "project": "WebKit",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 2865,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIgogIF0sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-06",
+      "name": "UI-06 [FR-14 NFR-11] empty text list and navigation",
+      "project": "Mobile-Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 2609,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIgogIF0sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        }
+      ]
+    },
+    {
+      "id": "UI-07",
+      "name": "UI-07 [FR-18 NFR-11] no HTTP errors or console errors in authorized area",
+      "project": "Chromium",
+      "status": "failed",
+      "requirements": [
+        "FR-18",
+        "NFR-11"
+      ],
+      "duration_ms": 2012,
+      "errors": [
+        "Error: [{\"method\":\"GET\",\"path\":\"/api/v1/cards/all\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/due\",\"status\":400}]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 12\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/all\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/due\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  77 |   const response=page.waitForResponse(r=>r.url().includes('/api/v1/cards/all'));\n  78 |   await page.goto('/cards');await response;await expect(page.locator('h1')).toBeVisible();\n> 79 |   expect(observed.requests,JSON.stringify(observed.requests)).toEqual([]);expect(observed.console).toEqual([]);\n     |                                                               ^\n  80 | });\n  81 | test('UI-08 [FR-14 NFR-11] short and long titles, fifty real records',async({page,request})=>{\n  82 |   const user=await signedIn(page,request);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:79:63"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-07",
+      "name": "UI-07 [FR-18 NFR-11] no HTTP errors or console errors in authorized area",
+      "project": "Firefox",
+      "status": "failed",
+      "requirements": [
+        "FR-18",
+        "NFR-11"
+      ],
+      "duration_ms": 3581,
+      "errors": [
+        "Error: [{\"method\":\"GET\",\"path\":\"/api/v1/cards/due\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/all\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/due\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/all\",\"status\":400}]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 22\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/due\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/all\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/due\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/all\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  77 |   const response=page.waitForResponse(r=>r.url().includes('/api/v1/cards/all'));\n  78 |   await page.goto('/cards');await response;await expect(page.locator('h1')).toBeVisible();\n> 79 |   expect(observed.requests,JSON.stringify(observed.requests)).toEqual([]);expect(observed.console).toEqual([]);\n     |                                                               ^\n  80 | });\n  81 | test('UI-08 [FR-14 NFR-11] short and long titles, fifty real records',async({page,request})=>{\n  82 |   const user=await signedIn(page,request);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:79:63"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-Firefox\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvYWxsIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-Firefox\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-07",
+      "name": "UI-07 [FR-18 NFR-11] no HTTP errors or console errors in authorized area",
+      "project": "WebKit",
+      "status": "failed",
+      "requirements": [
+        "FR-18",
+        "NFR-11"
+      ],
+      "duration_ms": 2595,
+      "errors": [
+        "Error: [{\"method\":\"GET\",\"path\":\"/api/v1/cards/all\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/due\",\"status\":400}]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 12\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/all\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/due\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  77 |   const response=page.waitForResponse(r=>r.url().includes('/api/v1/cards/all'));\n  78 |   await page.goto('/cards');await response;await expect(page.locator('h1')).toBeVisible();\n> 79 |   expect(observed.requests,JSON.stringify(observed.requests)).toEqual([]);expect(observed.console).toEqual([]);\n     |                                                               ^\n  80 | });\n  81 | test('UI-08 [FR-14 NFR-11] short and long titles, fifty real records',async({page,request})=>{\n  82 |   const user=await signedIn(page,request);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:79:63"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-WebKit\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-WebKit\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-07",
+      "name": "UI-07 [FR-18 NFR-11] no HTTP errors or console errors in authorized area",
+      "project": "Mobile-Chromium",
+      "status": "failed",
+      "requirements": [
+        "FR-18",
+        "NFR-11"
+      ],
+      "duration_ms": 1876,
+      "errors": [
+        "Error: [{\"method\":\"GET\",\"path\":\"/api/v1/cards/due\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/all\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/all\",\"status\":400},{\"method\":\"GET\",\"path\":\"/api/v1/cards/due\",\"status\":400}]\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 22\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/due\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/all\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/all\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"method\": \"GET\",\u001b[39m\n\u001b[31m+     \"path\": \"/api/v1/cards/due\",\u001b[39m\n\u001b[31m+     \"status\": 400,\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  77 |   const response=page.waitForResponse(r=>r.url().includes('/api/v1/cards/all'));\n  78 |   await page.goto('/cards');await response;await expect(page.locator('h1')).toBeVisible();\n> 79 |   expect(observed.requests,JSON.stringify(observed.requests)).toEqual([]);expect(observed.console).toEqual([]);\n     |                                                               ^\n  80 | });\n  81 | test('UI-08 [FR-14 NFR-11] short and long titles, fifty real records',async({page,request})=>{\n  82 |   const user=await signedIn(page,request);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:79:63"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-Mobile-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiLAogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIgogIF0sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9hbGwiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-07-FR-18--31626-e-errors-in-authorized-area-Mobile-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-08",
+      "name": "UI-08 [FR-14 NFR-11] short and long titles, fifty real records",
+      "project": "Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 3213,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiCiAgXSwKICAicmVxdWVzdHMiOiBbCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvYWxsIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        }
+      ]
+    },
+    {
+      "id": "UI-08",
+      "name": "UI-08 [FR-14 NFR-11] short and long titles, fifty real records",
+      "project": "Firefox",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 8126,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogWwogICAgewogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJlcnJvciI6ICJOU19CSU5ESU5HX0FCT1JURUQiCiAgICB9LAogICAgewogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJlcnJvciI6ICJOU19CSU5ESU5HX0FCT1JURUQiCiAgICB9CiAgXQp9"
+        }
+      ]
+    },
+    {
+      "id": "UI-08",
+      "name": "UI-08 [FR-14 NFR-11] short and long titles, fifty real records",
+      "project": "WebKit",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 3898,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiCiAgXSwKICAicmVxdWVzdHMiOiBbCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvYWxsIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        }
+      ]
+    },
+    {
+      "id": "UI-08",
+      "name": "UI-08 [FR-14 NFR-11] short and long titles, fifty real records",
+      "project": "Mobile-Chromium",
+      "status": "passed",
+      "requirements": [
+        "FR-14",
+        "NFR-11"
+      ],
+      "duration_ms": 3529,
+      "errors": [],
+      "attachments": [
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiCiAgXSwKICAicmVxdWVzdHMiOiBbCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9hbGwiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        }
+      ]
+    },
+    {
+      "id": "UI-09",
+      "name": "UI-09 [FR-10] create text through UI",
+      "project": "Chromium",
+      "status": "failed",
+      "requirements": [
+        "FR-10"
+      ],
+      "duration_ms": 2722,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  91 | });\n  92 | test('UI-09 [FR-10] create text through UI',async({page,request})=>{\n> 93 |   await signedIn(page,request);const r=await new TextsPage(page).create('UI reading','Hello world!');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/texts$/);\n     |                                                                                                                         ^\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n  96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:93:121"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiUE9TVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvdGV4dHMiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-09",
+      "name": "UI-09 [FR-10] create text through UI",
+      "project": "Firefox",
+      "status": "failed",
+      "requirements": [
+        "FR-10"
+      ],
+      "duration_ms": 3701,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  91 | });\n  92 | test('UI-09 [FR-10] create text through UI',async({page,request})=>{\n> 93 |   await signedIn(page,request);const r=await new TextsPage(page).create('UI reading','Hello world!');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/texts$/);\n     |                                                                                                                         ^\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n  96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:93:121"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-Firefox\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIlBPU1QiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL3RleHRzIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogW10KfQ=="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-Firefox\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-09",
+      "name": "UI-09 [FR-10] create text through UI",
+      "project": "WebKit",
+      "status": "failed",
+      "requirements": [
+        "FR-10"
+      ],
+      "duration_ms": 3542,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  91 | });\n  92 | test('UI-09 [FR-10] create text through UI',async({page,request})=>{\n> 93 |   await signedIn(page,request);const r=await new TextsPage(page).create('UI reading','Hello world!');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/texts$/);\n     |                                                                                                                         ^\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n  96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:93:121"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-WebKit\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiUE9TVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvdGV4dHMiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9CiAgXSwKICAiZmFpbHVyZXMiOiBbCiAgICB7CiAgICAgICJwYXRoIjogIi9zL291dGZpdC92MTUvUUdZdnpfTVZjQmVOUDROSnRFdHFVWUxrbncud29mZjIiLAogICAgICAiZXJyb3IiOiAiTG9hZCByZXF1ZXN0IGNhbmNlbGxlZCIKICAgIH0KICBdCn0="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-WebKit\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-09",
+      "name": "UI-09 [FR-10] create text through UI",
+      "project": "Mobile-Chromium",
+      "status": "failed",
+      "requirements": [
+        "FR-10"
+      ],
+      "duration_ms": 2182,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m400\u001b[39m\n\n  91 | });\n  92 | test('UI-09 [FR-10] create text through UI',async({page,request})=>{\n> 93 |   await signedIn(page,request);const r=await new TextsPage(page).create('UI reading','Hello world!');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/texts$/);\n     |                                                                                                                         ^\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n  96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:93:121"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-Mobile-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiLAogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIgogIF0sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIlBPU1QiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL3RleHRzIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogWwogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxVVlMa253LndvZmYyIiwKICAgICAgImVycm9yIjogIm5ldDo6RVJSX0FCT1JURUQiCiAgICB9CiAgXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-09-FR-10-create-text-through-UI-Mobile-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-10",
+      "name": "UI-10 [FR-16] create card through UI",
+      "project": "Chromium",
+      "status": "failed",
+      "requirements": [
+        "FR-16"
+      ],
+      "duration_ms": 2179,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m404\u001b[39m\n\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n> 96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n     |                                                                                                              ^\n  97 | });\n  98 |\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:96:110"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiLAogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwNCAoTm90IEZvdW5kKSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2FsbCIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJQT1NUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcyIsCiAgICAgICJzdGF0dXMiOiA0MDQKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-Chromium\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-10",
+      "name": "UI-10 [FR-16] create card through UI",
+      "project": "Firefox",
+      "status": "failed",
+      "requirements": [
+        "FR-16"
+      ],
+      "duration_ms": 6443,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m404\u001b[39m\n\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n> 96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n     |                                                                                                              ^\n  97 | });\n  98 |\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:96:110"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-Firefox\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogW10sCiAgInJlcXVlc3RzIjogWwogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJQT1NUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcyIsCiAgICAgICJzdGF0dXMiOiA0MDQKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-Firefox\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-10",
+      "name": "UI-10 [FR-16] create card through UI",
+      "project": "WebKit",
+      "status": "failed",
+      "requirements": [
+        "FR-16"
+      ],
+      "duration_ms": 3167,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m404\u001b[39m\n\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n> 96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n     |                                                                                                              ^\n  97 | });\n  98 |\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:96:110"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-WebKit\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDQgKE5vdCBGb3VuZCkiCiAgXSwKICAicmVxdWVzdHMiOiBbCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9kdWUiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIlBPU1QiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzIiwKICAgICAgInN0YXR1cyI6IDQwNAogICAgfQogIF0sCiAgImZhaWx1cmVzIjogWwogICAgewogICAgICAicGF0aCI6ICIvcy9vdXRmaXQvdjE1L1FHWXZ6X01WY0JlTlA0Tkp0RXRxVVlMa253LndvZmYyIiwKICAgICAgImVycm9yIjogIkxvYWQgcmVxdWVzdCBjYW5jZWxsZWQiCiAgICB9CiAgXQp9"
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-WebKit\\error-context.md"
+        }
+      ]
+    },
+    {
+      "id": "UI-10",
+      "name": "UI-10 [FR-16] create card through UI",
+      "project": "Mobile-Chromium",
+      "status": "failed",
+      "requirements": [
+        "FR-16"
+      ],
+      "duration_ms": 2134,
+      "errors": [
+        "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m201\u001b[39m\nReceived: \u001b[31m404\u001b[39m\n\n  94 | });\n  95 | test('UI-10 [FR-16] create card through UI',async({page,request})=>{\n> 96 |   await signedIn(page,request);const r=await new CardsPage(page).create('hello','привет');expect(r.status()).toBe(201);await expect(page).toHaveURL(/\\/cards$/);\n     |                                                                                                              ^\n  97 | });\n  98 |\n    at D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\acceptance\\ui\\compatibility.spec.cjs:96:110"
+      ],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "contentType": "image/png",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-Mobile-Chromium\\test-failed-1.png"
+        },
+        {
+          "name": "network-console.json",
+          "contentType": "application/json",
+          "body": "ewogICJjb25zb2xlIjogWwogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwMCAoQmFkIFJlcXVlc3QpIiwKICAgICJGYWlsZWQgdG8gbG9hZCByZXNvdXJjZTogdGhlIHNlcnZlciByZXNwb25kZWQgd2l0aCBhIHN0YXR1cyBvZiA0MDAgKEJhZCBSZXF1ZXN0KSIsCiAgICAiRmFpbGVkIHRvIGxvYWQgcmVzb3VyY2U6IHRoZSBzZXJ2ZXIgcmVzcG9uZGVkIHdpdGggYSBzdGF0dXMgb2YgNDAwIChCYWQgUmVxdWVzdCkiLAogICAgIkZhaWxlZCB0byBsb2FkIHJlc291cmNlOiB0aGUgc2VydmVyIHJlc3BvbmRlZCB3aXRoIGEgc3RhdHVzIG9mIDQwNCAoTm90IEZvdW5kKSIKICBdLAogICJyZXF1ZXN0cyI6IFsKICAgIHsKICAgICAgIm1ldGhvZCI6ICJHRVQiLAogICAgICAicGF0aCI6ICIvYXBpL3YxL2NhcmRzL2R1ZSIsCiAgICAgICJzdGF0dXMiOiA0MDAKICAgIH0sCiAgICB7CiAgICAgICJtZXRob2QiOiAiR0VUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcy9hbGwiLAogICAgICAic3RhdHVzIjogNDAwCiAgICB9LAogICAgewogICAgICAibWV0aG9kIjogIkdFVCIsCiAgICAgICJwYXRoIjogIi9hcGkvdjEvY2FyZHMvZHVlIiwKICAgICAgInN0YXR1cyI6IDQwMAogICAgfSwKICAgIHsKICAgICAgIm1ldGhvZCI6ICJQT1NUIiwKICAgICAgInBhdGgiOiAiL2FwaS92MS9jYXJkcyIsCiAgICAgICJzdGF0dXMiOiA0MDQKICAgIH0KICBdLAogICJmYWlsdXJlcyI6IFtdCn0="
+        },
+        {
+          "name": "error-context",
+          "contentType": "text/markdown",
+          "path": "D:\\Uni\\Sem5\\ВПО\\wordition-api\\docs\\lab4\\evidence\\ui\\artifacts\\compatibility-UI-10-FR-16-create-card-through-UI-Mobile-Chromium\\error-context.md"
+        }
+      ]
+    }
+  ]
+}

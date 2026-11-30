@@ -1,0 +1,276 @@
+[
+  {
+    "Check": "registration",
+    "Status": 200,
+    "Body": "Account created",
+    "Cookie": null
+  },
+  {
+    "Check": "duplicate login",
+    "Status": 409,
+    "Body": "{\"message\":\"This login already exists\",\"statusCode\":409,\"traceId\":\"0HNP87CU3LA6I:00000002\"}",
+    "Cookie": null
+  },
+  {
+    "Check": "invalid registration",
+    "Status": 400,
+    "Body": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"Login\":[\"The field Login must be a string with a minimum length of 3 and a maximum length of 20.\"],\"Password\":[\"The field Password must be a string or array type with a minimum length of '8'.\"],\"Email.Value\":[\"The Value field is not a valid e-mail address.\"]},\"traceId\":\"00-a307b663275bcee42e82f7ac008df3bd-90733e67b3114793-00\"}",
+    "Cookie": null
+  },
+  {
+    "Check": "wrong password",
+    "Status": 401,
+    "Body": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.2\",\"title\":\"Unauthorized\",\"status\":401,\"traceId\":\"00-eccea49d62e6289f52498315430cb428-2e2d4c8f1e8faa52-00\"}",
+    "Cookie": null
+  },
+  {
+    "Check": "login",
+    "Status": 200,
+    "Body": "[JWT omitted]",
+    "Cookie": "refreshToken=[omitted]; expires=Wed, 11 Nov 2026 08:32:16 GMT; path=/; samesite=strict; httponly"
+  },
+  {
+    "Check": "anonymous cards",
+    "Status": 401,
+    "Body": null,
+    "Cookie": null
+  },
+  {
+    "Check": "create deck",
+    "Status": 201,
+    "Body": "\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\"",
+    "Cookie": null
+  },
+  {
+    "Check": "create card",
+    "Status": 201,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-12T08:32:16.7884595Z\",\"createdAt\":\"2026-10-12T08:32:16.7881868Z\",\"lastReviewedAt\":null,\"state\":1,\"intervals\":{\"again\":1,\"hard\":5,\"good\":10,\"easy\":23040}}",
+    "Cookie": null
+  },
+  {
+    "Check": "deck cards",
+    "Status": 200,
+    "Body": "[{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-12T08:32:16.788459Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":null,\"state\":1,\"intervals\":{\"again\":1,\"hard\":5,\"good\":10,\"easy\":23040}}]",
+    "Cookie": null
+  },
+  {
+    "Check": "due cards",
+    "Status": 200,
+    "Body": "[{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-12T08:32:16.788459Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":null,\"state\":1,\"intervals\":{\"again\":1,\"hard\":5,\"good\":10,\"easy\":23040}}]",
+    "Cookie": null
+  },
+  {
+    "Check": "review rating 3",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-12T08:42:17.1374813Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.1374813Z\",\"state\":1,\"intervals\":{\"again\":1,\"hard\":10,\"good\":4320,\"easy\":8640}}",
+    "Cookie": null
+  },
+  {
+    "Check": "review rating 3",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-16T08:32:17.2253861Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.2253861Z\",\"state\":2,\"intervals\":{\"again\":10,\"hard\":2880,\"good\":5760,\"easy\":11520}}",
+    "Cookie": null
+  },
+  {
+    "Check": "review rating 1",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-12T08:42:17.2398518Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.2398518Z\",\"state\":3,\"intervals\":{\"again\":10,\"hard\":15,\"good\":1440,\"easy\":2880}}",
+    "Cookie": null
+  },
+  {
+    "Check": "review rating 3",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2026-10-13T08:32:17.250531Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.250531Z\",\"state\":2,\"intervals\":{\"again\":10,\"hard\":1440,\"good\":1440,\"easy\":5760}}",
+    "Cookie": null
+  },
+  {
+    "Check": "invalid rating",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2027-10-03T08:32:17.2632572Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.2632572Z\",\"state\":2,\"intervals\":{\"again\":10,\"hard\":511200,\"good\":521280,\"easy\":501120}}",
+    "Cookie": null
+  },
+  {
+    "Check": "get reviewed card",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"word\":\"hello\",\"contextSentence\":\"Hello world!\",\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2027-10-03T08:32:17.263257Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.263257Z\",\"state\":2,\"intervals\":{\"again\":10,\"hard\":511200,\"good\":521280,\"easy\":501120}}",
+    "Cookie": null
+  },
+  {
+    "Check": "deck counts",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b8ce-7107-aee6-9c0ea2a98471\",\"name\":\"Lab1 vocabulary\",\"countCardsLearning\":0,\"countCardsReview\":1,\"countCardsRelearning\":0,\"countAllCards\":1}",
+    "Cookie": null
+  },
+  {
+    "Check": "create text",
+    "Status": 400,
+    "Body": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"Title\":[\"The Title field is required.\"]},\"traceId\":\"00-a285603242dbfc1cebfbd98e8e14f5e5-d8298e3d07dd1d37-00\"}",
+    "Cookie": null
+  },
+  {
+    "Check": "refresh",
+    "Status": 200,
+    "Body": "[JWT omitted]",
+    "Cookie": [
+      "refreshToken=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; samesite=strict; httponly",
+      "refreshToken=[omitted]; expires=Wed, 11 Nov 2026 08:32:17 GMT; path=/; samesite=strict; httponly"
+    ]
+  },
+  {
+    "Check": "logout",
+    "Status": 200,
+    "Body": "Logged out",
+    "Cookie": "refreshToken=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; samesite=strict; httponly"
+  },
+  {
+    "Check": "refresh after logout",
+    "Status": 401,
+    "Body": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.2\",\"title\":\"Unauthorized\",\"status\":401,\"traceId\":\"00-c2af849b49b34ae7e749a1b039c532c6-4a87f3475045d53a-00\"}",
+    "Cookie": "refreshToken=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; samesite=strict; httponly"
+  },
+  {
+    "Check": "login owner",
+    "Status": 200,
+    "Body": "[JWT omitted]"
+  },
+  {
+    "Check": "create text multipart",
+    "Status": 201,
+    "Body": "{\"id\":\"01a12f3e-af6e-736c-b174-03daf965cc4d\",\"title\":\"Lab1 text\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:33:19.7212535Z\",\"tokens\":null}"
+  },
+  {
+    "Check": "tokenized text",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3e-af6e-736c-b174-03daf965cc4d\",\"title\":\"Lab1 text\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:33:19.721253Z\",\"tokens\":[{\"content\":\" \",\"type\":\"Space\",\"position\":1},{\"content\":\"am\",\"type\":\"Word\",\"position\":2},{\"content\":\" \",\"type\":\"Space\",\"position\":4},{\"content\":\" \",\"type\":\"Space\",\"position\":6},{\"content\":\"student\",\"type\":\"Word\",\"position\":7},{\"content\":\" \",\"type\":\"Space\",\"position\":15},{\"content\":\"hello\",\"type\":\"Word\",\"position\":17},{\"content\":\" \",\"type\":\"Space\",\"position\":24},{\"content\":\"can\",\"type\":\"Word\",\"position\":25},{\"content\":\"!\",\"type\":\"Point\",\"position\":30}]}"
+  },
+  {
+    "Check": "update text multipart",
+    "Status": 200,
+    "Body": ""
+  },
+  {
+    "Check": "updated text",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3e-af6e-736c-b174-03daf965cc4d\",\"title\":\"Updated\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:33:19.721253Z\",\"tokens\":[{\"content\":\"Hello\",\"type\":\"Word\",\"position\":0},{\"content\":\" \",\"type\":\"Space\",\"position\":5},{\"content\":\"world\",\"type\":\"Word\",\"position\":6},{\"content\":\"!\",\"type\":\"Point\",\"position\":11}]}"
+  },
+  {
+    "Check": "text list",
+    "Status": 200,
+    "Body": "[{\"id\":\"01a12f3e-af6e-736c-b174-03daf965cc4d\",\"title\":\"Updated\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:33:19.721253Z\",\"tokens\":null}]"
+  },
+  {
+    "Check": "empty deck name",
+    "Status": 201,
+    "Body": "\"01a12f3e-b004-7012-8db1-0d8a3e98bcf3\""
+  },
+  {
+    "Check": "word too long",
+    "Status": 500,
+    "Body": "{\"message\":\"An error occured\",\"statusCode\":500,\"traceId\":\"0HNP87CU3LA6L:0000000A\"}"
+  },
+  {
+    "Check": "missing card deck",
+    "Status": 404,
+    "Body": "{\"message\":\"The requested resource was not found\",\"statusCode\":404,\"traceId\":\"0HNP87CU3LA6L:0000000B\"}"
+  },
+  {
+    "Check": "register second user",
+    "Status": 200,
+    "Body": "Account created"
+  },
+  {
+    "Check": "login second user",
+    "Status": 200,
+    "Body": "[JWT omitted]"
+  },
+  {
+    "Check": "second user deck",
+    "Status": 201,
+    "Body": "\"01a12f3e-b0ee-732a-b2d7-46da7e3d6db9\""
+  },
+  {
+    "Check": "foreign card get",
+    "Status": 404,
+    "Body": "{\"message\":\"The requested resource was not found\",\"statusCode\":404,\"traceId\":\"0HNP87CU3LA6M:00000004\"}"
+  },
+  {
+    "Check": "foreign deck get",
+    "Status": 404,
+    "Body": "{\"message\":\"The requested resource was not found\",\"statusCode\":404,\"traceId\":\"0HNP87CU3LA6M:00000005\"}"
+  },
+  {
+    "Check": "foreign card review",
+    "Status": 404,
+    "Body": "{\"message\":\"The requested resource was not found\",\"statusCode\":404,\"traceId\":\"0HNP87CU3LA6M:00000006\"}"
+  },
+  {
+    "Check": "move card to foreign deck",
+    "Status": 204,
+    "Body": ""
+  },
+  {
+    "Check": "foreign deck after move",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3e-b0ee-732a-b2d7-46da7e3d6db9\",\"name\":\"Other deck\",\"countCardsLearning\":0,\"countCardsReview\":1,\"countCardsRelearning\":0,\"countAllCards\":1}"
+  },
+  {
+    "Check": "foreign deck cards after move",
+    "Status": 200,
+    "Body": "[]"
+  },
+  {
+    "Check": "owner card after move",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3d-b99f-794b-965b-d1725dda5271\",\"deckId\":\"01a12f3e-b0ee-732a-b2d7-46da7e3d6db9\",\"word\":\"hello\",\"contextSentence\":null,\"translation\":\"привет\",\"definition\":null,\"language\":0,\"due\":\"2027-10-03T08:32:17.263257Z\",\"createdAt\":\"2026-10-12T08:32:16.788186Z\",\"lastReviewedAt\":\"2026-10-12T08:32:17.263257Z\",\"state\":2,\"intervals\":{\"again\":10,\"hard\":511200,\"good\":521280,\"easy\":501120}}"
+  },
+  {
+    "Check": "delete foreign deck as owner",
+    "Status": 404,
+    "Body": "{\"message\":\"The requested resource was not found\",\"statusCode\":404,\"traceId\":\"0HNP87CU3LA6L:0000000E\"}"
+  },
+  {
+    "Check": "delete second user deck",
+    "Status": 204,
+    "Body": ""
+  },
+  {
+    "Check": "card after foreign deck deletion",
+    "Status": 404,
+    "Body": "{\"message\":\"The requested resource was not found\",\"statusCode\":404,\"traceId\":\"0HNP87CU3LA6L:0000000F\"}"
+  },
+  {
+    "Check": "TXT upload",
+    "Status": 201,
+    "Body": "{\"id\":\"01a12f3f-8783-721d-bc5b-1135364e6b1c\",\"title\":\"TXT fixture\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:34:15.0406509Z\",\"tokens\":null}"
+  },
+  {
+    "Check": "TXT tokens",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3f-8783-721d-bc5b-1135364e6b1c\",\"title\":\"TXT fixture\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:34:15.04065Z\",\"tokens\":[{\"content\":\"Hello\",\"type\":\"Word\",\"position\":0},{\"content\":\" \",\"type\":\"Space\",\"position\":5},{\"content\":\"world\",\"type\":\"Word\",\"position\":6},{\"content\":\"!\",\"type\":\"Point\",\"position\":11}]}"
+  },
+  {
+    "Check": "DOCX upload",
+    "Status": 201,
+    "Body": "{\"id\":\"01a12f3f-87ef-7752-8c25-d163e4ec89d3\",\"title\":\"DOCX fixture\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:34:15.1505154Z\",\"tokens\":null}"
+  },
+  {
+    "Check": "DOCX tokens",
+    "Status": 200,
+    "Body": "{\"id\":\"01a12f3f-87ef-7752-8c25-d163e4ec89d3\",\"title\":\"DOCX fixture\",\"language\":1,\"isPublic\":false,\"createdAt\":\"2026-10-12T08:34:15.150515Z\",\"tokens\":[]}"
+  },
+  {
+    "Check": "translation hello",
+    "Status": 200,
+    "Body": "{\"translation\":\"Алло\",\"definition\":null,\"wordType\":null}"
+  },
+  {
+    "Check": "legacy cards all route",
+    "Status": 400,
+    "Body": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"cardId\":[\"The value 'all' is not valid.\"]},\"traceId\":\"00-5dd800a48e1fa120c125d7b612b84e71-f218e3f6c0e2155a-00\"}"
+  },
+  {
+    "Check": "legacy cards due route",
+    "Status": 400,
+    "Body": "{\"type\":\"https://tools.ietf.org/html/rfc9110#section-15.5.1\",\"title\":\"One or more validation errors occurred.\",\"status\":400,\"errors\":{\"cardId\":[\"The value 'due' is not valid.\"]},\"traceId\":\"00-d9a43b217207494858c2536a812fb5e8-f67170119751f316-00\"}"
+  }
+]

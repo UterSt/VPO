@@ -1,0 +1,31 @@
+[2026-11-30 16:10:58,137] NOVA-LAPTOP/INFO/locust.main: Starting Locust 2.47.0
+[2026-11-30 16:10:58,137] NOVA-LAPTOP/INFO/locust.main: Run time limit set to 35 seconds
+[2026-11-30 16:10:58,137] NOVA-LAPTOP/INFO/locust.runners: Ramping to 1 users at a rate of 5.00 per second
+[2026-11-30 16:10:58,137] NOVA-LAPTOP/INFO/locust.runners: All users spawned: {"Student": 1} (1 total users)
+[2026-11-30 16:11:32,106] NOVA-LAPTOP/INFO/locust.main: --run-time limit reached, shutting down
+[2026-11-30 16:11:32,454] NOVA-LAPTOP/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+DELETE   DELETE text/{id}                                                                   5     0(0.00%) |      4       3       6      4 |    0.15        0.00
+GET      GET card/{id}                                                                      5     0(0.00%) |      5       4       6      5 |    0.15        0.00
+GET      GET cards                                                                         13     0(0.00%) |      5       3      11      5 |    0.39        0.00
+GET      GET deck/{id}/due                                                                  5     0(0.00%) |      7       4      15      5 |    0.15        0.00
+GET      GET texts                                                                          6     0(0.00%) |      4       3       4      4 |    0.18        0.00
+POST     POST text                                                                          5     0(0.00%) |      6       4       8      6 |    0.15        0.00
+PUT      PUT card/{id}/review                                                               2     0(0.00%) |     12      11      13     13 |    0.06        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                        41     0(0.00%) |      5       3      15      5 |    1.22        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+DELETE   DELETE text/{id}                                                                        4      4      4      7      7      7      7      7      7      7      7      5
+GET      GET card/{id}                                                                           5      6      6      6      6      6      6      6      6      6      6      5
+GET      GET cards                                                                               5      5      6      6      6     11     11     11     11     11     11     13
+GET      GET deck/{id}/due                                                                       5      6      6     15     15     15     15     15     15     15     15      5
+GET      GET texts                                                                               4      4      5      5      5      5      5      5      5      5      5      6
+POST     POST text                                                                               6      7      7      9      9      9      9      9      9      9      9      5
+PUT      PUT card/{id}/review                                                                   13     13     13     13     13     13     13     13     13     13     13      2
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              5      6      6      6      9     12     15     15     15     15     15     41
+

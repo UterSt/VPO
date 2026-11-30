@@ -1,0 +1,280 @@
+diff --git a/src/components/ui/button.tsx b/src/components/ui/button.tsx
+index 438ebff..17a9cca 100644
+--- a/src/components/ui/button.tsx
++++ b/src/components/ui/button.tsx
+@@ -47,4 +47,4 @@ const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
+ )
+ Button.displayName = 'Button'
+ 
+-export { Button, buttonVariants }
++export { Button }
+diff --git a/src/pages/cards/CardFormPage.tsx b/src/pages/cards/CardFormPage.tsx
+index ad359c3..9af4401 100644
+--- a/src/pages/cards/CardFormPage.tsx
++++ b/src/pages/cards/CardFormPage.tsx
+@@ -1,4 +1,4 @@
+-import { useState, useEffect } from 'react'
++import { useState } from 'react'
+ import { useNavigate, useParams, Link } from 'react-router-dom'
+ import { useTranslation } from 'react-i18next'
+ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
+@@ -28,10 +28,6 @@ function CardForm({ initial, onSubmit, loading, submitLabel }: CardFormProps) {
+     translationLanguage: initial?.translationLanguage ?? Language.Russian,
+   })
+ 
+-  useEffect(() => {
+-    if (initial) setForm((prev) => ({ ...prev, ...initial }))
+-  }, [initial?.word])
+-
+   function set<K extends keyof CardRequest>(key: K, val: CardRequest[K]) {
+     setForm((prev) => ({ ...prev, [key]: val }))
+   }
+@@ -189,6 +185,7 @@ export function CardFormPage() {
+ 
+       <div className="bg-card border border-border rounded-xl p-6">
+         <CardForm
++          key={isEdit ? existing?.id ?? 'loading' : 'new'}
+           initial={initial}
+           onSubmit={handleSubmit}
+           loading={loading}
+diff --git a/src/pages/cards/ReviewPage.tsx b/src/pages/cards/ReviewPage.tsx
+index d7b6a1c..a3f0ac9 100644
+--- a/src/pages/cards/ReviewPage.tsx
++++ b/src/pages/cards/ReviewPage.tsx
+@@ -1,4 +1,4 @@
+-import { useState, useRef, useEffect, useCallback } from 'react'
++import { useState, useEffect, useCallback } from 'react'
+ import { Link } from 'react-router-dom'
+ import { useTranslation } from 'react-i18next'
+ import { useMutation } from '@tanstack/react-query'
+@@ -42,8 +42,8 @@ function getIntervalMins(card: CardResponse, rating: Rating): number {
+   }[rating]
+ }
+ 
+-// Сортировка: сначала карточки у которых Due уже наступил (по Due asc),
+-// потом будущие (тоже по Due asc — ближайшие первыми)
++// РЎРѕСЂС‚РёСЂРѕРІРєР°: СЃРЅР°С‡Р°Р»Р° РєР°СЂС‚РѕС‡РєРё Сѓ РєРѕС‚РѕСЂС‹С… Due СѓР¶Рµ РЅР°СЃС‚СѓРїРёР» (РїРѕ Due asc),
++// РїРѕС‚РѕРј Р±СѓРґСѓС‰РёРµ (С‚РѕР¶Рµ РїРѕ Due asc вЂ” Р±Р»РёР¶Р°Р№С€РёРµ РїРµСЂРІС‹РјРё)
+ function sortQueue(cards: CardResponse[]): CardResponse[] {
+   const now = new Date()
+   const due = cards.filter((c) => new Date(c.due) <= now).sort(
+@@ -55,7 +55,7 @@ function sortQueue(cards: CardResponse[]): CardResponse[] {
+   return [...due, ...future]
+ }
+ 
+-// Счётчики по типу карточек в очереди
++// РЎС‡С‘С‚С‡РёРєРё РїРѕ С‚РёРїСѓ РєР°СЂС‚РѕС‡РµРє РІ РѕС‡РµСЂРµРґРё
+ interface QueueCounts {
+   new: number
+   learning: number
+@@ -95,13 +95,13 @@ function ReviewCard({
+   const { t } = useTranslation()
+   const { language } = useSettingsStore()
+   const [flipped, setFlipped] = useState(false)
+-  const startRef = useRef(Date.now())
++  const [startedAt] = useState(() => Date.now())
+ 
+   const reviewMutation = useMutation({
+     mutationFn: (rating: Rating) =>
+       apiReviewCard(card.id, {
+         rating,
+-        reviewDuration: Date.now() - startRef.current,
++        reviewDuration: Date.now() - startedAt,
+       }),
+     onSuccess: (updatedCard) => onReviewed(updatedCard),
+     onError: () => toast.error(t('common.error')),
+@@ -109,14 +109,14 @@ function ReviewCard({
+ 
+   return (
+     <div className="flex flex-col items-center w-full max-w-md mx-auto">
+-      {/* Счётчики в стиле Anki */}
++      {/* РЎС‡С‘С‚С‡РёРєРё РІ СЃС‚РёР»Рµ Anki */}
+       <div className="flex items-center justify-between w-full mb-6">
+         <QueueCounters counts={counts} />
+       </div>
+ 
+       <div className="flip-card-container w-full" style={{ height: 300 }}>
+         <div className={`flip-card-inner${flipped ? ' flipped' : ''}`}>
+-          {/* Лицевая сторона — только слово */}
++          {/* Р›РёС†РµРІР°СЏ СЃС‚РѕСЂРѕРЅР° вЂ” С‚РѕР»СЊРєРѕ СЃР»РѕРІРѕ */}
+           <div
+             className={`flip-card-front bg-card border-2 rounded-2xl p-8 flex flex-col items-center justify-center gap-3 transition-all ${
+               !flipped
+@@ -131,7 +131,7 @@ function ReviewCard({
+             )}
+           </div>
+ 
+-          {/* Оборотная сторона — слово + перевод + определение + контекст */}
++          {/* РћР±РѕСЂРѕС‚РЅР°СЏ СЃС‚РѕСЂРѕРЅР° вЂ” СЃР»РѕРІРѕ + РїРµСЂРµРІРѕРґ + РѕРїСЂРµРґРµР»РµРЅРёРµ + РєРѕРЅС‚РµРєСЃС‚ */}
+           <div className="flip-card-back bg-card border-2 border-primary/30 rounded-2xl p-8 flex flex-col items-center justify-center gap-2">
+             <p className="text-lg font-semibold text-muted-foreground text-center">{card.word}</p>
+             <div className="w-8 h-px bg-border my-1" />
+@@ -218,9 +218,10 @@ export function ReviewPage() {
+   const [reviewedCount, setReviewedCount] = useState(0)
+   const [isLoading, setIsLoading] = useState(true)
+   const [sessionDone, setSessionDone] = useState(false)
+-  const sessionStartRef = useRef(Date.now())
++  const [sessionStartedAt] = useState(() => Date.now())
++  const [durationMs, setDurationMs] = useState(0)
+ 
+-  // Загружаем очередь с сервера
++  // Р—Р°РіСЂСѓР¶Р°РµРј РѕС‡РµСЂРµРґСЊ СЃ СЃРµСЂРІРµСЂР°
+   const fetchQueue = useCallback(async () => {
+     try {
+       const cards = await apiGetDueCards()
+@@ -231,7 +232,7 @@ export function ReviewPage() {
+     }
+   }, [t])
+ 
+-  // Первичная загрузка
++  // РџРµСЂРІРёС‡РЅР°СЏ Р·Р°РіСЂСѓР·РєР°
+   useEffect(() => {
+     fetchQueue().then((cards) => {
+       setQueue(sortQueue(cards))
+@@ -242,44 +243,19 @@ export function ReviewPage() {
+   const current = queue[0] as CardResponse | undefined
+   const counts = getCounts(queue)
+ 
+-  async function handleReviewed(updatedCard: CardResponse) {
+-    // Убираем текущую карточку из очереди
+-    setQueue((prev) => {
+-      const rest = prev.slice(1)
+-
+-      // Пересортируем остаток — вдруг за время пока смотрели карточку
+-      // у какой-то будущей наступил Due
+-      const resorted = sortQueue(rest)
+-      return resorted
+-    })
+-
+-    // Запрашиваем обновлённую очередь с сервера (бэк вернёт карточку
+-    // снова если её Due уже наступил или попадает в learnAheadMinutes)
++  async function handleReviewed() {
++    const rest = queue.slice(1)
+     const fresh = await fetchQueue()
+-
+-    setQueue((prev) => {
+-      // Берём id карточек которые уже в локальной очереди
+-      const existingIds = new Set(prev.map((c) => c.id))
+-
+-      // Добавляем только новые карточки которых ещё нет в очереди
+-      // (например обновлённая карточка вернулась с сервера)
+-      const toAdd = fresh.filter((c) => !existingIds.has(c.id))
+-
+-      const merged = sortQueue([...prev, ...toAdd])
+-
+-      // Обновляем данные уже существующих карточек (state, due, intervals)
+-      const updatedMap = new Map(fresh.map((c) => [c.id, c]))
+-      const withUpdates = merged.map((c) => updatedMap.get(c.id) ?? c)
+-
+-      if (withUpdates.length === 0) {
+-        setSessionDone(true)
+-        setReviewedCount((n) => n + 1)
+-        return []
+-      }
+-
+-      setReviewedCount((n) => n + 1)
+-      return sortQueue(withUpdates)
+-    })
++    const existingIds = new Set(rest.map((card) => card.id))
++    const added = fresh.filter((card) => !existingIds.has(card.id))
++    const updated = new Map(fresh.map((card) => [card.id, card]))
++    const next = sortQueue([...rest, ...added].map((card) => updated.get(card.id) ?? card))
++    setQueue(next)
++    setReviewedCount((count) => count + 1)
++    if (next.length === 0) {
++      setDurationMs(Date.now() - sessionStartedAt)
++      setSessionDone(true)
++    }
+   }
+ 
+   if (isLoading) {
+@@ -304,7 +280,7 @@ export function ReviewPage() {
+       {queue.length === 0 && !sessionDone ? (
+         <div className="flex flex-col items-center text-center py-16 animate-fade-in">
+           <div className="w-16 h-16 rounded-full bg-emerald-500/10 flex items-center justify-center mb-4">
+-            <span className="text-3xl">🎉</span>
++            <span className="text-3xl">рџЋ‰</span>
+           </div>
+           <p className="font-semibold text-foreground text-lg">{t('review.noDue')}</p>
+           <p className="text-muted-foreground text-sm mt-1 mb-6">{t('review.noDueHint')}</p>
+@@ -315,7 +291,7 @@ export function ReviewPage() {
+       ) : sessionDone ? (
+         <SessionComplete
+           count={reviewedCount}
+-          durationMs={Date.now() - sessionStartRef.current}
++          durationMs={durationMs}
+         />
+       ) : current ? (
+         <ReviewCard
+diff --git a/src/pages/texts/TextFormPage.tsx b/src/pages/texts/TextFormPage.tsx
+index 2630d1d..104a0e4 100644
+--- a/src/pages/texts/TextFormPage.tsx
++++ b/src/pages/texts/TextFormPage.tsx
+@@ -1,4 +1,4 @@
+-import { useState, useEffect } from 'react'
++import { useState } from 'react'
+ import { useNavigate, useParams, Link } from 'react-router-dom'
+ import { useTranslation } from 'react-i18next'
+ import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
+@@ -24,23 +24,13 @@ export function TextFormPage() {
+     enabled: isEdit,
+   })
+ 
+-  const [form, setForm] = useState<TextRequest>({
+-    title: '',
+-    text: '',
+-    isPublic: false,
+-    language: Language.English,
+-  })
+-
+-  useEffect(() => {
+-    if (existing) {
+-      setForm({
+-        title: existing.title,
+-        text: existing.tokens.map((tk) => tk.content).join(''),
+-        isPublic: existing.isPublic,
+-        language: existing.language,
+-      })
+-    }
+-  }, [existing?.id])
++  const [draft, setDraft] = useState<{ id: string | undefined; value: TextRequest } | null>(null)
++  const form: TextRequest = draft && draft.id === id ? draft.value : existing ? {
++    title: existing.title,
++    text: existing.tokens.map((token) => token.content).join(''),
++    isPublic: existing.isPublic,
++    language: existing.language,
++  } : { title: '', text: '', isPublic: false, language: Language.English }
+ 
+   const createMutation = useMutation({ mutationFn: apiCreateText })
+   const updateMutation = useMutation({
+@@ -49,7 +39,7 @@ export function TextFormPage() {
+   const loading = createMutation.isPending || updateMutation.isPending
+ 
+   function set<K extends keyof TextRequest>(key: K, val: TextRequest[K]) {
+-    setForm((prev) => ({ ...prev, [key]: val }))
++    setDraft({ id, value: { ...form, [key]: val } })
+   }
+ 
+   async function handleSubmit(e: React.FormEvent) {
+diff --git a/src/pages/texts/TextReaderPage.tsx b/src/pages/texts/TextReaderPage.tsx
+index a4153d6..8c14ab0 100644
+--- a/src/pages/texts/TextReaderPage.tsx
++++ b/src/pages/texts/TextReaderPage.tsx
+@@ -1,7 +1,7 @@
+ import { useState, useRef, useEffect } from 'react'
+ import { useParams, Link } from 'react-router-dom'
+ import { useTranslation } from 'react-i18next'
+-import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query'
++import { useQuery, useQueryClient } from '@tanstack/react-query'
+ import { ArrowLeft, Loader2, Plus, X } from 'lucide-react'
+ import { Button } from '@/components/ui/button'
+ import { Input, Textarea, Label } from '@/components/ui/form-elements'
+@@ -171,7 +171,7 @@ export function TextReaderPage() {
+       </div>
+ 
+       <p className="text-xs text-muted-foreground mb-6 bg-accent/40 rounded-lg px-3 py-2">
+-        {t('reader.translation')} — {t('lang.' + (targetLang === Language.Russian ? 'russian' : 'english'))}. Нажимай на слова для перевода.
++        {t('reader.translation')} вЂ” {t('lang.' + (targetLang === Language.Russian ? 'russian' : 'english'))}. РќР°Р¶РёРјР°Р№ РЅР° СЃР»РѕРІР° РґР»СЏ РїРµСЂРµРІРѕРґР°.
+       </p>
+ 
+       <div ref={containerRef} className="relative bg-card border border-border rounded-xl p-6">

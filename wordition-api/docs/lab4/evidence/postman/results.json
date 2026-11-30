@@ -1,0 +1,915 @@
+{
+  "started": 1795892362673,
+  "completed": 1795892371835,
+  "stats": {
+    "iterations": {
+      "total": 1,
+      "pending": 0,
+      "failed": 0
+    },
+    "items": {
+      "total": 57,
+      "pending": 0,
+      "failed": 0
+    },
+    "scripts": {
+      "total": 114,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequests": {
+      "total": 57,
+      "pending": 0,
+      "failed": 0
+    },
+    "requests": {
+      "total": 57,
+      "pending": 0,
+      "failed": 0
+    },
+    "tests": {
+      "total": 57,
+      "pending": 0,
+      "failed": 0
+    },
+    "assertions": {
+      "total": 100,
+      "pending": 0,
+      "failed": 5
+    },
+    "testScripts": {
+      "total": 57,
+      "pending": 0,
+      "failed": 0
+    },
+    "prerequestScripts": {
+      "total": 57,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "results": [
+    {
+      "name": "API-01 register A",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 1205,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-02 duplicate login",
+      "method": "POST",
+      "status": 409,
+      "responseTimeMs": 295,
+      "assertions": [
+        {
+          "name": "HTTP 409",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-03 invalid registration",
+      "method": "POST",
+      "status": 400,
+      "responseTimeMs": 44,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-04 wrong password",
+      "method": "POST",
+      "status": 401,
+      "responseTimeMs": 101,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-05 login A and link JWT",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 243,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "JWT structure",
+          "passed": true
+        },
+        {
+          "name": "HttpOnly cookie",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-06 refresh rotates session",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 109,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-07 logout",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 18,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-08 refresh after logout",
+      "method": "POST",
+      "status": 401,
+      "responseTimeMs": 5,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-09 login again for CRUD",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 115,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-10 anonymous cards",
+      "method": "GET",
+      "status": 401,
+      "responseTimeMs": 9,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-11 anonymous texts/all",
+      "method": "GET",
+      "status": 401,
+      "responseTimeMs": 5,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-12 anonymous decks",
+      "method": "GET",
+      "status": 401,
+      "responseTimeMs": 3,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-13 anonymous translation",
+      "method": "GET",
+      "status": 401,
+      "responseTimeMs": 4,
+      "assertions": [
+        {
+          "name": "HTTP 401",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-14 create own deck",
+      "method": "POST",
+      "status": 201,
+      "responseTimeMs": 226,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "GUID and Location",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-15 list decks",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 136,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Own deck in array",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-16 read deck",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 60,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Deck fields",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-17 empty deck name",
+      "method": "POST",
+      "status": 201,
+      "responseTimeMs": 9,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": false,
+          "error": "expected response to have status code 400 but got 201"
+        }
+      ]
+    },
+    {
+      "name": "API-18 create text via multipart",
+      "method": "POST",
+      "status": 201,
+      "responseTimeMs": 125,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Text structure and values",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-19 list texts",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 8,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Own text present",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-20 read tokens",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 42,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Tokens reconstruct content",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-21 edit text",
+      "method": "PUT",
+      "status": 200,
+      "responseTimeMs": 42,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-22 read changed text",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 9,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Changed fields and immutable creation date",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-23 empty text title",
+      "method": "POST",
+      "status": 400,
+      "responseTimeMs": 4,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-24 create card",
+      "method": "POST",
+      "status": 201,
+      "responseTimeMs": 252,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        },
+        {
+          "name": "Initial card values",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-25 list own cards",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 45,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Array contains own card",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-26 read card",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 29,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Card fields",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-27 cards in selected deck",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 47,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Selected deck only",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-28 due queue",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 62,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Due card included",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-29 edit card",
+      "method": "PUT",
+      "status": 204,
+      "responseTimeMs": 70,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-30 valid Easy review",
+      "method": "PUT",
+      "status": 200,
+      "responseTimeMs": 113,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Review state and timestamp",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-31 invalid review",
+      "method": "PUT",
+      "status": 200,
+      "responseTimeMs": 15,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": false,
+          "error": "expected response to have status code 400 but got 200"
+        }
+      ]
+    },
+    {
+      "name": "API-32 long word",
+      "method": "POST",
+      "status": 500,
+      "responseTimeMs": 69,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": false,
+          "error": "expected response to have status code 400 but got 500"
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-33 translation",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 151,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "Translation fields and value",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-34 provider error",
+      "method": "GET",
+      "status": 500,
+      "responseTimeMs": 16,
+      "assertions": [
+        {
+          "name": "HTTP 502",
+          "passed": false,
+          "error": "expected response to have status code 502 but got 500"
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-35 unknown endpoint",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 2,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-36 missing card",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 11,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-37 malformed GUID",
+      "method": "GET",
+      "status": 400,
+      "responseTimeMs": 11,
+      "assertions": [
+        {
+          "name": "HTTP 400",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-38 register B",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 151,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-39 login B",
+      "method": "POST",
+      "status": 200,
+      "responseTimeMs": 191,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-40 B creates deck",
+      "method": "POST",
+      "status": 201,
+      "responseTimeMs": 7,
+      "assertions": [
+        {
+          "name": "HTTP 201",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-41 IDOR GET /cards/{{cardA}}",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 35,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-42 IDOR PUT /cards/{{cardA}}",
+      "method": "PUT",
+      "status": 404,
+      "responseTimeMs": 11,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-43 IDOR DELETE /cards/{{cardA}}",
+      "method": "DELETE",
+      "status": 404,
+      "responseTimeMs": 24,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-44 IDOR PUT /cards/{{cardA}}/review",
+      "method": "PUT",
+      "status": 404,
+      "responseTimeMs": 7,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-45 IDOR GET /decks/{{deckA}}",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 13,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-46 IDOR DELETE /decks/{{deckA}}",
+      "method": "DELETE",
+      "status": 404,
+      "responseTimeMs": 29,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-47 IDOR GET /texts/{{textA}}",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 10,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-48 IDOR PUT /texts/{{textA}}",
+      "method": "PUT",
+      "status": 404,
+      "responseTimeMs": 22,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-49 IDOR DELETE /texts/{{textA}}",
+      "method": "DELETE",
+      "status": 404,
+      "responseTimeMs": 23,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-50 foreign card absent from B list",
+      "method": "GET",
+      "status": 200,
+      "responseTimeMs": 7,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        },
+        {
+          "name": "No foreign card",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-51 move into foreign deck",
+      "method": "PUT",
+      "status": 204,
+      "responseTimeMs": 14,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": false,
+          "error": "expected response to have status code 404 but got 204"
+        }
+      ]
+    },
+    {
+      "name": "API-52 delete own card",
+      "method": "DELETE",
+      "status": 204,
+      "responseTimeMs": 17,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-53 deleted card absent",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 8,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-54 delete own text",
+      "method": "DELETE",
+      "status": 200,
+      "responseTimeMs": 15,
+      "assertions": [
+        {
+          "name": "HTTP 200",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-55 deleted text absent",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 7,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-56 delete own deck",
+      "method": "DELETE",
+      "status": 204,
+      "responseTimeMs": 12,
+      "assertions": [
+        {
+          "name": "HTTP 204",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "name": "API-57 deleted deck absent",
+      "method": "GET",
+      "status": 404,
+      "responseTimeMs": 8,
+      "assertions": [
+        {
+          "name": "HTTP 404",
+          "passed": true
+        },
+        {
+          "name": "No internal details in error response",
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "failed": 5
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="780" viewBox="0 0 1040 780" role="img" aria-labelledby="title desc">
+<title id="title">Варианты использования Wordition API</title><desc id="desc">Гость связан с регистрацией и входом, учащийся с семью функциями API; MyMemory участвует в получении перевода.</desc>
+<rect width="1040" height="780" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" font-size="17" fill="#172337" stroke="#334155" stroke-width="2">
+<rect x="300" y="30" width="450" height="720" rx="5" fill="#f8fafc"/>
+<text x="525" y="62" text-anchor="middle" stroke="none" font-size="23" font-weight="bold">Wordition API</text>
+<g fill="none"><circle cx="120" cy="90" r="15"/><path d="M120 105v55m-30-35h60m-30 35-25 35m25-35 25 35"/>
+<circle cx="120" cy="440" r="15"/><path d="M120 455v55m-30-35h60m-30 35-25 35m25-35 25 35"/>
+<circle cx="915" cy="340" r="15"/><path d="M915 355v55m-30-35h60m-30 35-25 35m25-35 25 35"/>
+<path d="M150 125L360 125M150 475L360 205M150 475L360 285M150 475L360 365M150 475L360 445M150 475L360 525M150 475L360 605M150 475L360 685M885 375L690 365"/>
+</g>
+<g stroke="none" text-anchor="middle"><text x="120" y="225">Гость</text><text x="120" y="575">Учащийся</text><text x="915" y="455">MyMemory</text></g>
+<g fill="#eaf2ff"><ellipse cx="525" cy="125" rx="165" ry="31"/><ellipse cx="525" cy="205" rx="165" ry="31"/><ellipse cx="525" cy="285" rx="165" ry="31"/><ellipse cx="525" cy="365" rx="165" ry="31"/><ellipse cx="525" cy="445" rx="165" ry="31"/><ellipse cx="525" cy="525" rx="165" ry="31"/><ellipse cx="525" cy="605" rx="165" ry="31"/><ellipse cx="525" cy="685" rx="165" ry="31"/></g>
+<g stroke="none" text-anchor="middle"><text x="525" y="122">UC-01</text><text x="525" y="142">Регистрация и вход</text><text x="525" y="202">UC-02</text><text x="525" y="222">Продление сеанса и выход</text><text x="525" y="282">UC-03</text><text x="525" y="302">Управление текстами и чтение</text><text x="525" y="362">UC-04</text><text x="525" y="382">Получение перевода</text><text x="525" y="442">UC-05</text><text x="525" y="462">Управление колодами</text><text x="525" y="522">UC-06</text><text x="525" y="542">Управление карточками</text><text x="525" y="602">UC-07</text><text x="525" y="622">Повторение лексики</text><text x="525" y="682">UC-08</text><text x="525" y="702">Доступ к личным данным</text></g>
+</g></svg>

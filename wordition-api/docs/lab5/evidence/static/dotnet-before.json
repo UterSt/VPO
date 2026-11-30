@@ -1,0 +1,2270 @@
+[
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "261a3974-790e-44f7-9d05-868e78cd1c06"
+    },
+    "FileName": "AuthController.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\Controllers\\AuthController.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 25,
+        "CharNumber": 83,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 81,
+        "CharNumber": 49,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "cd514c4b-fb2c-471a-8d94-1e8030de5715"
+    },
+    "FileName": "CardsController.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\Controllers\\CardsController.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 27,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 49,
+        "CharNumber": 54,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 49,
+        "CharNumber": 74,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 51,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 53,
+        "CharNumber": 74,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 71,
+        "CharNumber": 8,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 72,
+        "CharNumber": 8,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 73,
+        "CharNumber": 8,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 75,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "8c70b069-bcfb-4ab3-a813-a35d48eb5d17"
+    },
+    "FileName": "DecksController.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\Controllers\\DecksController.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 29,
+        "CharNumber": 75,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 32,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 43,
+        "CharNumber": 77,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 44,
+        "CharNumber": 54,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 44,
+        "CharNumber": 74,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 53,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 60,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "012d1b0b-627b-4627-8c07-7318be641909"
+    },
+    "FileName": "TextsController.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\Controllers\\TextsController.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 20,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 25,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 46,
+        "CharNumber": 73,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 47,
+        "CharNumber": 59,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 47,
+        "CharNumber": 79,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 47,
+        "CharNumber": 82,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 54,
+        "CharNumber": 61,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "3814d976-6a94-4164-8b2c-9f357af65c8a"
+    },
+    "FileName": "TranslationController.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\Controllers\\TranslationController.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 17,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 53,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "62a4970e-8303-4fe2-b7a7-e640a7b121a9"
+    },
+    "FileName": "BearerSecuritySchemeTransformer.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\OpenApi\\BearerSecuritySchemeTransformer.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 24,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 26 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 26,
+        "CharNumber": 45,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "3f9fb37f-b43b-48fb-b28f-10b539111f94"
+      },
+      "Id": "fb123ffe-ec20-4271-ae73-09361d2df0d2"
+    },
+    "FileName": "Program.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.API\\Program.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 36,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 120,
+        "CharNumber": 39,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 19 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "64fd8ad6-25ba-4e90-902a-4269487cc5b2"
+      },
+      "Id": "75ac713d-4025-417a-9b64-b637245f9e6c"
+    },
+    "FileName": "LengthRepetitionIntervals.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Domain\\Entities\\LengthRepetitionIntervals.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 5,
+        "CharNumber": 23,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 5,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 22,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 22,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 22,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "64fd8ad6-25ba-4e90-902a-4269487cc5b2"
+      },
+      "Id": "4939bb22-18be-4f8c-84ee-8749282cf1a8"
+    },
+    "FileName": "Text.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Domain\\Entities\\Text.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 27,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "64fd8ad6-25ba-4e90-902a-4269487cc5b2"
+      },
+      "Id": "3acaae40-941b-4a6e-9f57-3086783e5747"
+    },
+    "FileName": "WorditionCard.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Domain\\Entities\\WorditionCard.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 37,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 21,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 23,
+        "CharNumber": 26,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 24,
+        "CharNumber": 58,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "64fd8ad6-25ba-4e90-902a-4269487cc5b2"
+      },
+      "Id": "9366f586-68b1-47fd-8cfc-34ef7d4b6b74"
+    },
+    "FileName": "WordTranslation.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Domain\\Entities\\WordTranslation.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "64fd8ad6-25ba-4e90-902a-4269487cc5b2"
+      },
+      "Id": "36e9aa2b-7ac9-4873-9dea-58a95b7dd5f6"
+    },
+    "FileName": "BadGatewayException.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Domain\\Exceptions\\BadGatewayException.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 3,
+        "CharNumber": 65,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 3,
+        "CharNumber": 114,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "64fd8ad6-25ba-4e90-902a-4269487cc5b2"
+      },
+      "Id": "74f30183-de0c-4798-bec9-2fc2289c95dd"
+    },
+    "FileName": "ForbiddenException.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Domain\\Exceptions\\ForbiddenException.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 3,
+        "CharNumber": 166,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 3,
+        "CharNumber": 193,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "2ed5718d-66e1-4a82-9c81-029869074789"
+    },
+    "FileName": "AuthRequest.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Auth\\AuthRequest.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 14,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 43,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "355ea873-5285-4239-9e7a-ebac8e80dbaf"
+    },
+    "FileName": "CardMapping.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Cards\\CardMapping.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 27,
+        "CharNumber": 5,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 28,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 29,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 30,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 31,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 32,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 33,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 34,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 35,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 36,
+        "CharNumber": 9,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      },
+      {
+        "LineNumber": 37,
+        "CharNumber": 5,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\\s\\s\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "38fd6d93-2d2a-4a4e-bdf1-3c1a59f06051"
+    },
+    "FileName": "CardRequest.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Cards\\CardRequest.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 11,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "ac18cf8b-1110-4104-a740-f2c20d1d5fda"
+    },
+    "FileName": "CardResponse.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Cards\\CardResponse.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 14,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 26,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "4bf2c31a-dc16-4e65-bb4e-e95fca95170b"
+    },
+    "FileName": "DeckDto.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Decks\\DeckDto.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 5,
+        "CharNumber": 21,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 5,
+        "CharNumber": 30,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 25,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 36,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 45,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 43,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 9,
+        "CharNumber": 38,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 9,
+        "CharNumber": 47,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 10,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 10,
+        "CharNumber": 40,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "f037c622-55f6-4b09-a47f-e9355074278f"
+    },
+    "FileName": "DeckResponse.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Decks\\DeckResponse.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 5,
+        "CharNumber": 21,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 5,
+        "CharNumber": 30,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 25,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 36,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 45,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 43,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 9,
+        "CharNumber": 38,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 9,
+        "CharNumber": 47,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 10,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 10,
+        "CharNumber": 40,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "635b6ed5-e9e5-4f63-8a53-b1bc1da4e035"
+    },
+    "FileName": "EnumExtensions.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\EnumExtensions.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 14,
+        "CharNumber": 36,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "90345b35-f8b9-45c1-8ff5-7a0f647f49f3"
+    },
+    "FileName": "TextRequest.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Texts\\TextRequest.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 15,
+        "CharNumber": 27,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "554fad8c-da92-4160-8bcf-18116955cb3a"
+    },
+    "FileName": "TextResponse.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Texts\\TextResponse.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 11,
+        "CharNumber": 27,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "c65b6421-7e60-4961-912a-d4806b59672f"
+    },
+    "FileName": "TranslationResponse.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\DTO\\Translations\\TranslationResponse.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 5,
+        "CharNumber": 41,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 5,
+        "CharNumber": 50,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 6,
+        "CharNumber": 41,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 30,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 7,
+        "CharNumber": 39,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "815f84ea-a451-4805-8c5d-93d2affccbfd"
+    },
+    "FileName": "ICardRepository.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\Interfaces\\Repositories\\ICardRepository.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 10,
+        "CharNumber": 73,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 74,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "2bf5859f-79cb-4d69-8f1e-d69ef2fa0b15"
+    },
+    "FileName": "IUnitOfWork.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\Interfaces\\Repositories\\IUnitOfWork.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 9,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "3c1e55db-d774-452d-8c83-c5441d1db151"
+    },
+    "FileName": "AuthService.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\Services\\AuthService.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 64,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 79,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "b95573b6-17d8-43c6-aa44-89f031b474a9"
+    },
+    "FileName": "CardService.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\Services\\CardService.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 40,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 23,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 27,
+        "CharNumber": 20,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 36,
+        "CharNumber": 20,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 46,
+        "CharNumber": 49,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "edc275fc-a7f4-4f34-8191-c87eb4594e06"
+    },
+    "FileName": "TextService.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\Services\\TextService.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 14,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 19,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "dd97060e-dfd8-43d0-ad36-96276303a8cc"
+    },
+    "FileName": "LoginCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Auth\\Commands\\LoginCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 10,
+        "CharNumber": 64,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "7444903c-8305-4874-8d61-37ee2fccdaa1"
+    },
+    "FileName": "LogoutCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Auth\\Commands\\LogoutCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 7,
+        "CharNumber": 52,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 57,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "5a1eb77c-e417-4f35-ac41-accc9b432872"
+    },
+    "FileName": "RefreshCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Auth\\Commands\\RefreshCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 58,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "033a493e-3fff-43f6-a437-3926f70cc1bf"
+    },
+    "FileName": "RegisterCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Auth\\Commands\\RegisterCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 10,
+        "CharNumber": 81,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 28,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "030cba0c-ac6a-422c-bf0c-3c37d80944f6"
+    },
+    "FileName": "AddCardCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Commands\\AddCardCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 40,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 58,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 28,
+        "CharNumber": 49,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 38,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "85932277-19aa-4d59-81a3-5b9353872321"
+    },
+    "FileName": "DeleteCardCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Commands\\DeleteCardCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 7,
+        "CharNumber": 61,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 12,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "0c908f3a-35bf-4a91-8fd2-75b3fa0e38e2"
+    },
+    "FileName": "ReviewCardCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Commands\\ReviewCardCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 16,
+        "CharNumber": 40,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 61,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 23,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 40,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "528b93df-89e0-4823-ad7b-61d65d2e0a61"
+    },
+    "FileName": "UpdateCardCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Commands\\UpdateCardCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 86,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 13,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "063b33fb-24a4-4136-be2d-33fa2e5c4a49"
+    },
+    "FileName": "GetAllCardQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Queries\\GetAllCardQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 7,
+        "CharNumber": 46,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 12,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 21,
+        "CharNumber": 20,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "4612aae3-bed6-4eab-8b9c-f8568d8d5093"
+    },
+    "FileName": "GetAllDueCardsQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Queries\\GetAllDueCardsQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 7,
+        "CharNumber": 63,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 12,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 21,
+        "CharNumber": 20,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "8eef8a2d-72b4-40d0-b8d0-0875abb7ba51"
+    },
+    "FileName": "GetCardFromDeckQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Queries\\GetCardFromDeckQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 17,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "dd9a2026-d5ce-4637-9a96-7f5861cb20a8"
+    },
+    "FileName": "GetCardQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Card\\Queries\\GetCardQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 13,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 23,
+        "CharNumber": 49,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "4d964b2b-f782-4123-9c8f-6a545b603687"
+    },
+    "FileName": "GetAllDecksQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Decks\\Queries\\GetAllDecksQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 22,
+        "CharNumber": 19,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "ad010cfa-6f23-404f-bb2e-c8240a127a25"
+    },
+    "FileName": "GetDeckQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Decks\\Queries\\GetDeckQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 56,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 23,
+        "CharNumber": 49,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "4494a7b8-83b7-4dc3-886e-5485bda6209b"
+    },
+    "FileName": "AddTextCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Texts\\Commands\\AddTextCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 70,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "fb4d62e7-e704-4b82-9505-9b48016ee094"
+    },
+    "FileName": "UpdateTextCommand.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Texts\\Commands\\UpdateTextCommand.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 18,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "877bf6fb-157c-4e36-8a0c-ec1bb5d44598"
+    },
+    "FileName": "DocxReaderStrategy.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Texts\\Factory\\DocxReaderStrategy.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 7,
+        "CharNumber": 90,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "ad4901fd-14fd-420a-ba24-4d372aa429df"
+    },
+    "FileName": "TxtReaderStrategy.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Texts\\Factory\\TxtReaderStrategy.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 7,
+        "CharNumber": 90,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "335fdb41-fb51-4e63-8583-fc787606e1bf"
+    },
+    "FileName": "GetTextQuery.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\Texts\\Queries\\GetTextQuery.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 9,
+        "CharNumber": 56,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "90de483f-b09c-4d67-b2ef-1a7fda473e47"
+      },
+      "Id": "17b79c08-b5b6-40a6-bed6-fb1e86ff6d18"
+    },
+    "FileName": "TextTokenizer.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Application\\UseCases\\TextTokenizer.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 9,
+        "CharNumber": 49,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 24,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 21,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 26 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "ed509831-c652-4c8a-b92e-59ae6bb9ca17"
+    },
+    "FileName": "WorditionDbContext.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Context\\WorditionDbContext.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 13,
+        "CharNumber": 33,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 19,
+        "CharNumber": 92,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 19,
+        "CharNumber": 93,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 27,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "846a7401-3e96-4d87-8eac-979c077be461"
+    },
+    "FileName": "BadGatewayExceptionHandler.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\ExceptionHandlers\\BadGatewayExceptionHandler.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 109,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 99,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "4b3be610-d3b4-4fb9-a45c-2af435f01dec"
+    },
+    "FileName": "ExceptionHandlerBase.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\ExceptionHandlers\\ExceptionHandlerBase.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 11,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "09beefba-02e0-423d-95b2-a0ccbaf8a845"
+    },
+    "FileName": "ForbiddenExceptionHandler.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\ExceptionHandlers\\ForbiddenExceptionHandler.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 14,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 18,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "d3a9099a-bec5-4c97-9609-ee7b68c7121f"
+    },
+    "FileName": "GlobalExceptionHandler.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\ExceptionHandlers\\GlobalExceptionHandler.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 12,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "88bf4bef-7efb-4888-8b83-852b4e2f094f"
+    },
+    "FileName": "NotFoundExceptionHandler.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\ExceptionHandlers\\NotFoundExceptionHandler.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 14,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "103e9e01-ecdb-4516-a2eb-548cd6f0b892"
+    },
+    "FileName": "NotUniqueLoginHandler.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\ExceptionHandlers\\NotUniqueLoginHandler.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 77,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 70,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 17,
+        "CharNumber": 99,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "a3ab9cdd-9155-4a2e-b5e6-c90265bb1f4d"
+    },
+    "FileName": "MyMemoryResponse.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Models\\MyMemoryResponse.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 56,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 65,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "106efe88-c004-4360-a716-974f67855add"
+    },
+    "FileName": "MyMemoryResponseData.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Models\\MyMemoryResponseData.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 44,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 8,
+        "CharNumber": 53,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 10,
+        "CharNumber": 26,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 10,
+        "CharNumber": 35,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "4d329d12-27eb-4a35-930f-a6b6219e8e33"
+    },
+    "FileName": "CardRepository.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Repositories\\CardRepository.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 11,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 12,
+        "CharNumber": 46,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 16 \u043D\u0430 \u0022\\r\\n\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 28,
+        "CharNumber": 74,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 35,
+        "CharNumber": 39,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 39,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 73,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 18 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 85,
+        "CharNumber": 44,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 88,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "4412e59e-7155-4ede-843f-53de839ce0be"
+    },
+    "FileName": "EfUnitOfWork.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Repositories\\EfUnitOfWork.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 18,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 23,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "5b9ce319-cf06-4a06-8b49-32a7d112154d"
+    },
+    "FileName": "TextRepository.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Repositories\\TextRepository.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 8,
+        "CharNumber": 31,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      },
+      {
+        "LineNumber": 11,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 8,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      },
+      {
+        "LineNumber": 14,
+        "CharNumber": 22,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 7 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 16,
+        "CharNumber": 1,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 10 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 26,
+        "CharNumber": 55,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0412\u0441\u0442\u0430\u0432\u043A\u0430 \u0022\\s\u0022"
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "f50313ea-d2f2-4249-9593-68816c3ba35f"
+      },
+      "Id": "23f86b18-cb50-4d4d-abb7-847e4be61357"
+    },
+    "FileName": "UserRepository.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\src\\Wordition.Infrastructure\\Repositories\\UserRepository.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 11,
+        "CharNumber": 46,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0423\u0434\u0430\u043B\u0438\u0442\u044C \u0441\u0438\u043C\u0432\u043E\u043B\u044B (1)."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "fd691e81-8daa-4996-80bd-ac3a41bd82aa"
+      },
+      "Id": "42db66ba-23e5-4807-8ef2-a51e722bdcb9"
+    },
+    "FileName": "ApiIntegrationTests.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\tests\\Wordition.Tests\\Integration\\ApiIntegrationTests.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 278,
+        "CharNumber": 45,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 278,
+        "CharNumber": 47,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 278,
+        "CharNumber": 68,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 279,
+        "CharNumber": 30,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 279,
+        "CharNumber": 48,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 279,
+        "CharNumber": 76,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "fd691e81-8daa-4996-80bd-ac3a41bd82aa"
+      },
+      "Id": "bec5e342-7972-4c6d-a485-912981e2a81f"
+    },
+    "FileName": "ApiTest.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\tests\\Wordition.Tests\\Support\\ApiTest.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 71,
+        "CharNumber": 52,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 71,
+        "CharNumber": 79,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 135,
+        "CharNumber": 48,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 146,
+        "CharNumber": 40,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 146,
+        "CharNumber": 63,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 165,
+        "CharNumber": 63,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 165,
+        "CharNumber": 65,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 166,
+        "CharNumber": 59,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "fd691e81-8daa-4996-80bd-ac3a41bd82aa"
+      },
+      "Id": "a3723d02-968b-4587-b692-0481638e53ed"
+    },
+    "FileName": "UnitDependencies.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\tests\\Wordition.Tests\\Support\\UnitDependencies.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 38,
+        "CharNumber": 33,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 38,
+        "CharNumber": 35,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 38,
+        "CharNumber": 57,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 38,
+        "CharNumber": 79,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 38,
+        "CharNumber": 106,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 25 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 39,
+        "CharNumber": 43,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 39,
+        "CharNumber": 56,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 39,
+        "CharNumber": 71,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 39,
+        "CharNumber": 86,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 46,
+        "CharNumber": 25,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 46,
+        "CharNumber": 41,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 46,
+        "CharNumber": 65,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 47,
+        "CharNumber": 48,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 47,
+        "CharNumber": 82,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 52,
+        "CharNumber": 29,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 52,
+        "CharNumber": 46,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 55,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 55,
+        "CharNumber": 42,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "fd691e81-8daa-4996-80bd-ac3a41bd82aa"
+      },
+      "Id": "fe844cba-59ed-4b7f-8d50-120542bee96f"
+    },
+    "FileName": "TextAndCardTests.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\tests\\Wordition.Tests\\Unit\\TextAndCardTests.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 27,
+        "CharNumber": 32,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 27,
+        "CharNumber": 34,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 27,
+        "CharNumber": 55,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 27,
+        "CharNumber": 71,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 27,
+        "CharNumber": 90,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 28,
+        "CharNumber": 52,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  },
+  {
+    "DocumentId": {
+      "ProjectId": {
+        "Id": "fd691e81-8daa-4996-80bd-ac3a41bd82aa"
+      },
+      "Id": "7366e15f-f2c3-425d-a586-54aab93edcfe"
+    },
+    "FileName": "TokenFileAndErrorTests.cs",
+    "FilePath": "D:\\Uni\\Sem5\\\u0412\u041F\u041E\\wordition-api\\tests\\Wordition.Tests\\Unit\\TokenFileAndErrorTests.cs",
+    "FileChanges": [
+      {
+        "LineNumber": 36,
+        "CharNumber": 28,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 36,
+        "CharNumber": 30,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 36,
+        "CharNumber": 51,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 37,
+        "CharNumber": 81,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 44,
+        "CharNumber": 36,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 44,
+        "CharNumber": 64,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      },
+      {
+        "LineNumber": 46,
+        "CharNumber": 45,
+        "DiagnosticId": "WHITESPACE",
+        "FormatDescription": "\u0418\u0441\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0444\u043E\u0440\u043C\u0430\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u043F\u0440\u043E\u0431\u0435\u043B\u043E\u0432. \u0417\u0430\u043C\u0435\u043D\u0438\u0442\u0435 \u0441\u0438\u043C\u0432\u043E\u043B\u044B 1 \u043D\u0430 \u0022\\r\\n\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\\s\u0022."
+      }
+    ]
+  }
+]

@@ -1,0 +1,651 @@
+[
+  {
+    "id": "API-01",
+    "name": "register A",
+    "method": "POST",
+    "path": "/api/v1/auth/register",
+    "expected": 200,
+    "requirements": [
+      "FR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-02",
+    "name": "duplicate login",
+    "method": "POST",
+    "path": "/api/v1/auth/register",
+    "expected": 409,
+    "requirements": [
+      "FR-02",
+      "FR-27"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-03",
+    "name": "invalid registration",
+    "method": "POST",
+    "path": "/api/v1/auth/register",
+    "expected": 400,
+    "requirements": [
+      "FR-01",
+      "FR-27"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-04",
+    "name": "wrong password",
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "expected": 401,
+    "requirements": [
+      "FR-03"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-05",
+    "name": "login A and link JWT",
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "expected": 200,
+    "requirements": [
+      "FR-03",
+      "NFR-02"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-06",
+    "name": "refresh rotates session",
+    "method": "POST",
+    "path": "/api/v1/auth/refresh",
+    "expected": 200,
+    "requirements": [
+      "FR-04"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-07",
+    "name": "logout",
+    "method": "POST",
+    "path": "/api/v1/auth/logout",
+    "expected": 200,
+    "requirements": [
+      "FR-05"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-08",
+    "name": "refresh after logout",
+    "method": "POST",
+    "path": "/api/v1/auth/refresh",
+    "expected": 401,
+    "requirements": [
+      "FR-04",
+      "FR-05"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-09",
+    "name": "login again for CRUD",
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "expected": 200,
+    "requirements": [
+      "FR-03"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-10",
+    "name": "anonymous cards",
+    "method": "GET",
+    "path": "/api/v1/cards",
+    "expected": 401,
+    "requirements": [
+      "FR-06"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-11",
+    "name": "anonymous texts/all",
+    "method": "GET",
+    "path": "/api/v1/texts/all",
+    "expected": 401,
+    "requirements": [
+      "FR-06"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-12",
+    "name": "anonymous decks",
+    "method": "GET",
+    "path": "/api/v1/decks",
+    "expected": 401,
+    "requirements": [
+      "FR-06"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-13",
+    "name": "anonymous translation",
+    "method": "GET",
+    "path": "/api/v1/translation?Word=hello&OriginalLanguage=1&TargetLanguage=0",
+    "expected": 401,
+    "requirements": [
+      "FR-06"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-14",
+    "name": "create own deck",
+    "method": "POST",
+    "path": "/api/v1/decks",
+    "expected": 201,
+    "requirements": [
+      "FR-07"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-15",
+    "name": "list decks",
+    "method": "GET",
+    "path": "/api/v1/decks",
+    "expected": 200,
+    "requirements": [
+      "FR-08"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-16",
+    "name": "read deck",
+    "method": "GET",
+    "path": "/api/v1/decks/{{deckA}}",
+    "expected": 200,
+    "requirements": [
+      "FR-08"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-17",
+    "name": "empty deck name",
+    "method": "POST",
+    "path": "/api/v1/decks",
+    "expected": 400,
+    "requirements": [
+      "FR-07"
+    ],
+    "issue": "DEF-05"
+  },
+  {
+    "id": "API-18",
+    "name": "create text via multipart",
+    "method": "POST",
+    "path": "/api/v1/texts",
+    "expected": 201,
+    "requirements": [
+      "FR-10"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-19",
+    "name": "list texts",
+    "method": "GET",
+    "path": "/api/v1/texts/all",
+    "expected": 200,
+    "requirements": [
+      "FR-14"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-20",
+    "name": "read tokens",
+    "method": "GET",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 200,
+    "requirements": [
+      "FR-13",
+      "FR-14"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-21",
+    "name": "edit text",
+    "method": "PUT",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 200,
+    "requirements": [
+      "FR-15"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-22",
+    "name": "read changed text",
+    "method": "GET",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 200,
+    "requirements": [
+      "FR-15"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-23",
+    "name": "empty text title",
+    "method": "POST",
+    "path": "/api/v1/texts",
+    "expected": 400,
+    "requirements": [
+      "FR-10",
+      "FR-27"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-24",
+    "name": "create card",
+    "method": "POST",
+    "path": "/api/v1/cards",
+    "expected": 201,
+    "requirements": [
+      "FR-16",
+      "FR-17"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-25",
+    "name": "list own cards",
+    "method": "GET",
+    "path": "/api/v1/cards",
+    "expected": 200,
+    "requirements": [
+      "FR-18"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-26",
+    "name": "read card",
+    "method": "GET",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 200,
+    "requirements": [
+      "FR-18"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-27",
+    "name": "cards in selected deck",
+    "method": "GET",
+    "path": "/api/v1/decks/{{deckA}}/cards",
+    "expected": 200,
+    "requirements": [
+      "FR-18"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-28",
+    "name": "due queue",
+    "method": "GET",
+    "path": "/api/v1/decks/{{deckA}}/cards/due",
+    "expected": 200,
+    "requirements": [
+      "FR-19"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-29",
+    "name": "edit card",
+    "method": "PUT",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 204,
+    "requirements": [
+      "FR-20"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-30",
+    "name": "valid Easy review",
+    "method": "PUT",
+    "path": "/api/v1/cards/{{cardA}}/review",
+    "expected": 200,
+    "requirements": [
+      "FR-22",
+      "FR-23"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-31",
+    "name": "invalid review",
+    "method": "PUT",
+    "path": "/api/v1/cards/{{cardA}}/review",
+    "expected": 400,
+    "requirements": [
+      "FR-22",
+      "FR-27"
+    ],
+    "issue": "DEF-04"
+  },
+  {
+    "id": "API-32",
+    "name": "long word",
+    "method": "POST",
+    "path": "/api/v1/cards",
+    "expected": 400,
+    "requirements": [
+      "FR-16",
+      "FR-27"
+    ],
+    "issue": "DEF-06"
+  },
+  {
+    "id": "API-33",
+    "name": "translation",
+    "method": "GET",
+    "path": "/api/v1/translation?Word=hello&OriginalLanguage=1&TargetLanguage=0",
+    "expected": 200,
+    "requirements": [
+      "FR-25"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-34",
+    "name": "provider error",
+    "method": "GET",
+    "path": "/api/v1/translation?Word=provider-failure&OriginalLanguage=1&TargetLanguage=0",
+    "expected": 502,
+    "requirements": [
+      "FR-26"
+    ],
+    "issue": "DEF-07"
+  },
+  {
+    "id": "API-35",
+    "name": "unknown endpoint",
+    "method": "GET",
+    "path": "/api/v1/no-such-resource",
+    "expected": 404,
+    "requirements": [
+      "FR-27"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-36",
+    "name": "missing card",
+    "method": "GET",
+    "path": "/api/v1/cards/00000000-0000-0000-0000-000000000001",
+    "expected": 404,
+    "requirements": [
+      "FR-18",
+      "FR-27"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-37",
+    "name": "malformed GUID",
+    "method": "GET",
+    "path": "/api/v1/cards/not-a-guid",
+    "expected": 400,
+    "requirements": [
+      "FR-27"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-38",
+    "name": "register B",
+    "method": "POST",
+    "path": "/api/v1/auth/register",
+    "expected": 200,
+    "requirements": [
+      "FR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-39",
+    "name": "login B",
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "expected": 200,
+    "requirements": [
+      "FR-03"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-40",
+    "name": "B creates deck",
+    "method": "POST",
+    "path": "/api/v1/decks",
+    "expected": 201,
+    "requirements": [
+      "FR-07"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-41",
+    "name": "IDOR GET /cards/{{cardA}}",
+    "method": "GET",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-18",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-42",
+    "name": "IDOR PUT /cards/{{cardA}}",
+    "method": "PUT",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-20",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-43",
+    "name": "IDOR DELETE /cards/{{cardA}}",
+    "method": "DELETE",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-21",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-44",
+    "name": "IDOR PUT /cards/{{cardA}}/review",
+    "method": "PUT",
+    "path": "/api/v1/cards/{{cardA}}/review",
+    "expected": 404,
+    "requirements": [
+      "FR-23",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-45",
+    "name": "IDOR GET /decks/{{deckA}}",
+    "method": "GET",
+    "path": "/api/v1/decks/{{deckA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-08",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-46",
+    "name": "IDOR DELETE /decks/{{deckA}}",
+    "method": "DELETE",
+    "path": "/api/v1/decks/{{deckA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-09",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-47",
+    "name": "IDOR GET /texts/{{textA}}",
+    "method": "GET",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-14",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-48",
+    "name": "IDOR PUT /texts/{{textA}}",
+    "method": "PUT",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-15",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-49",
+    "name": "IDOR DELETE /texts/{{textA}}",
+    "method": "DELETE",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-15",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-50",
+    "name": "foreign card absent from B list",
+    "method": "GET",
+    "path": "/api/v1/cards",
+    "expected": 200,
+    "requirements": [
+      "FR-18",
+      "NFR-01"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-51",
+    "name": "move into foreign deck",
+    "method": "PUT",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-20",
+      "NFR-01"
+    ],
+    "issue": "DEF-03"
+  },
+  {
+    "id": "API-52",
+    "name": "delete own card",
+    "method": "DELETE",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 204,
+    "requirements": [
+      "FR-21"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-53",
+    "name": "deleted card absent",
+    "method": "GET",
+    "path": "/api/v1/cards/{{cardA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-21"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-54",
+    "name": "delete own text",
+    "method": "DELETE",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 200,
+    "requirements": [
+      "FR-15"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-55",
+    "name": "deleted text absent",
+    "method": "GET",
+    "path": "/api/v1/texts/{{textA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-15"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-56",
+    "name": "delete own deck",
+    "method": "DELETE",
+    "path": "/api/v1/decks/{{deckA}}",
+    "expected": 204,
+    "requirements": [
+      "FR-09"
+    ],
+    "issue": null
+  },
+  {
+    "id": "API-57",
+    "name": "deleted deck absent",
+    "method": "GET",
+    "path": "/api/v1/decks/{{deckA}}",
+    "expected": 404,
+    "requirements": [
+      "FR-09"
+    ],
+    "issue": null
+  }
+]

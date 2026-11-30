@@ -1,0 +1,12 @@
+{
+  "dotnet_before_files": 66,
+  "dotnet_before_changes": 246,
+  "diagnostics": {
+    "WHITESPACE": 246
+  },
+  "dotnet_after_files": 0,
+  "eslint_before_errors": 9,
+  "eslint_before_warnings": 2,
+  "eslint_after_errors": 0,
+  "eslint_after_warnings": 0
+}

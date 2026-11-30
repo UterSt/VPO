@@ -1,0 +1,42 @@
+{
+  "http": 200,
+  "before": {
+    "id": "01a22c9a-a8b3-79d7-a28b-109d96b25af2",
+    "deckId": "01a22c9a-a8a8-75b8-9562-ecd53709592f",
+    "word": "control",
+    "contextSentence": null,
+    "translation": "контроль",
+    "definition": null,
+    "language": 0,
+    "due": "2026-11-30T13:17:42.96317Z",
+    "createdAt": "2026-11-30T13:17:42.963169Z",
+    "lastReviewedAt": null,
+    "state": 1,
+    "intervals": {
+      "again": 1,
+      "hard": 5,
+      "good": 10,
+      "easy": 27360
+    }
+  },
+  "after": {
+    "id": "01a22c9a-a8b3-79d7-a28b-109d96b25af2",
+    "deckId": "01a22c9a-a8a8-75b8-9562-ecd53709592f",
+    "word": "control",
+    "contextSentence": null,
+    "translation": "контроль",
+    "definition": null,
+    "language": 0,
+    "due": "2026-11-30T13:17:42.96317Z",
+    "createdAt": "2026-11-30T13:17:42.963169Z",
+    "lastReviewedAt": null,
+    "state": 1,
+    "intervals": {
+      "again": 1,
+      "hard": 5,
+      "good": 10,
+      "easy": 27360
+    }
+  },
+  "unchanged": true
+}

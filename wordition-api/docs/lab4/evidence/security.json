@@ -1,0 +1,9 @@
+{
+  "anonymous_api": true,
+  "idor_passed": 10,
+  "idor_failed": 1,
+  "safe_error_checks": 26,
+  "unsafe_error_checks": 0,
+  "audit_records": 26216,
+  "audit_without_credentials": true
+}

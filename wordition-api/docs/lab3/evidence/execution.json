@@ -1,0 +1,2452 @@
+{
+  "source": "tests.trx",
+  "run": "TestResults\\lab3-20261031",
+  "times": {
+    "creation": "2026-10-31T10:18:37.9567469+03:00",
+    "queuing": "2026-10-31T10:18:37.9567474+03:00",
+    "start": "2026-10-31T10:18:31.9542205+03:00",
+    "finish": "2026-10-31T10:23:08.2505949+03:00"
+  },
+  "trx_sha256": "1aac6469628d0b9e598c603733ff822b5310ed9ca8d8688bf9ceb90b3ffb262e",
+  "counters": {
+    "total": "121",
+    "executed": "121",
+    "passed": "95",
+    "failed": "26",
+    "error": "0",
+    "timeout": "0",
+    "aborted": "0",
+    "inconclusive": "0",
+    "passedButRunAborted": "0",
+    "notRunnable": "0",
+    "notExecuted": "0",
+    "disconnected": "0",
+    "warning": "0",
+    "completed": "0",
+    "inProgress": "0",
+    "pending": "0"
+  },
+  "coverage": {
+    "lines-covered": "1117",
+    "lines-valid": "1333",
+    "line-rate": "0.8379000000000001"
+  },
+  "cases": [
+    {
+      "id": "TC-01",
+      "module": "auth",
+      "requirements": [
+        "FR-01"
+      ],
+      "title": "Границы регистрации",
+      "data": "login: ab / abc / 20 / 21 символ; password: 7 / 8 символов; валидный email.value",
+      "steps": [
+        "Для каждого набора создать отдельную БД.",
+        "POST /api/v1/auth/register.",
+        "Проверить HTTP-статус и количество Users."
+      ],
+      "expected": "400 для login 2/21 и пароля 7; 200 для login 3/20 и пароля 8; при отказе Users пустая.",
+      "method": "Registration_LengthBoundaries_ReturnExpectedStatus",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Registration_LengthBoundaries_ReturnExpectedStatus(login: \"abc\", password: \"12345678\", expected: 200)",
+          "outcome": "Passed",
+          "duration": "00:00:00.5738707",
+          "start": "2026-10-31T10:21:56.1698872+03:00",
+          "end": "2026-10-31T10:22:08.2510215+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Registration_LengthBoundaries_ReturnExpectedStatus(login: \"ab\", password: \"Password123!\", expected: 400)",
+          "outcome": "Passed",
+          "duration": "00:00:00.1887377",
+          "start": "2026-10-31T10:22:25.0362167+03:00",
+          "end": "2026-10-31T10:22:28.3678225+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Registration_LengthBoundaries_ReturnExpectedStatus(login: \"abc\", password: \"1234567\", expected: 400)",
+          "outcome": "Passed",
+          "duration": "00:00:00.1476125",
+          "start": "2026-10-31T10:22:13.0543108+03:00",
+          "end": "2026-10-31T10:22:20.9026466+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Registration_LengthBoundaries_ReturnExpectedStatus(login: \"abcdefghijklmnopqrst\", password: \"12345678\", expected: 200)",
+          "outcome": "Passed",
+          "duration": "00:00:00.4316442",
+          "start": "2026-10-31T10:22:20.9050693+03:00",
+          "end": "2026-10-31T10:22:25.0331050+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Registration_LengthBoundaries_ReturnExpectedStatus(login: \"abcdefghijklmnopqrstu\", password: \"12345678\", expected: 400)",
+          "outcome": "Passed",
+          "duration": "00:00:00.1113452",
+          "start": "2026-10-31T10:22:08.2635495+03:00",
+          "end": "2026-10-31T10:22:13.0499857+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 41
+    },
+    {
+      "id": "TC-02",
+      "module": "auth",
+      "requirements": [
+        "FR-02",
+        "FR-03",
+        "FR-04",
+        "FR-27"
+      ],
+      "title": "Дубликат, неверные реквизиты и отсутствие refresh",
+      "data": "Зарегистрированный reader; неверный пароль; отсутствующий missing; клиент без cookie",
+      "steps": [
+        "Зарегистрировать reader и войти.",
+        "Повторить регистрацию reader.",
+        "Выполнить login с неверным паролем и неизвестным login.",
+        "Вызвать refresh клиентом без cookie; проверить Users."
+      ],
+      "expected": "409; оба неверных login дают 401; refresh без cookie даёт 401; в Users одна запись.",
+      "method": "Register_DuplicateThenInvalidLogin_Return409And401",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Register_DuplicateThenInvalidLogin_Return409And401",
+          "outcome": "Passed",
+          "duration": "00:00:03.4827996",
+          "start": "2026-10-31T10:20:55.7781830+03:00",
+          "end": "2026-10-31T10:21:05.8897103+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 54
+    },
+    {
+      "id": "TC-03",
+      "module": "auth",
+      "requirements": [
+        "FR-01",
+        "NFR-02"
+      ],
+      "title": "Регистрация сохраняет проверяемый хеш",
+      "data": "Моки репозитория; reader / password123; reader@example.com",
+      "steps": [
+        "Настроить захват добавляемого User.",
+        "Вызвать RegisterCommandHandler.",
+        "Проверить PasswordHasher, владельца и вызов SaveAsync."
+      ],
+      "expected": "Хеш отличается от пароля и успешно проверяется PasswordHasher; GUID непустой; сохранение ровно один раз.",
+      "method": "Register_NewLogin_StoresVerifiableHashAndSaves",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Register_NewLogin_StoresVerifiableHashAndSaves",
+          "outcome": "Passed",
+          "duration": "00:00:00.3792898",
+          "start": "2026-10-31T10:18:38.8129309+03:00",
+          "end": "2026-10-31T10:18:39.1887473+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/AuthTests.cs",
+      "line": 16
+    },
+    {
+      "id": "TC-04",
+      "module": "auth",
+      "requirements": [
+        "FR-04"
+      ],
+      "title": "Валидный, отсутствующий и истёкший refresh",
+      "data": "Моки; validity=valid / missing / expired",
+      "steps": [
+        "Подготовить refresh с нужным сроком либо null.",
+        "Вызвать RefreshCommandHandler.",
+        "Проверить новые токены, удаление старого и сохранение."
+      ],
+      "expected": "Только valid выдаёт новую пару и отзывает старый хеш; missing/expired не выдают токены и не сохраняют изменения.",
+      "method": "Refresh_TokenValidity_RotatesOnlyActiveToken",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Refresh_TokenValidity_RotatesOnlyActiveToken(validity: \"missing\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0223073",
+          "start": "2026-10-31T10:18:38.7995687+03:00",
+          "end": "2026-10-31T10:18:38.8090789+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Refresh_TokenValidity_RotatesOnlyActiveToken(validity: \"expired\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0176161",
+          "start": "2026-10-31T10:18:38.7720271+03:00",
+          "end": "2026-10-31T10:18:38.7864521+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Refresh_TokenValidity_RotatesOnlyActiveToken(validity: \"valid\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0343862",
+          "start": "2026-10-31T10:18:38.7414386+03:00",
+          "end": "2026-10-31T10:18:38.7685173+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/AuthTests.cs",
+      "line": 87
+    },
+    {
+      "id": "TC-05",
+      "module": "auth",
+      "requirements": [
+        "FR-05"
+      ],
+      "title": "Logout отзывает хеш refresh",
+      "data": "Моки; исходная cookie и её хеш",
+      "steps": [
+        "Настроить GetHashToken.",
+        "Вызвать LogoutCommandHandler.",
+        "Проверить аргумент репозитория и SaveAsync."
+      ],
+      "expected": "Удаляется хеш, а не исходная cookie; сохранение один раз.",
+      "method": "Logout_RemovesHashRatherThanRawCookie",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Logout_RemovesHashRatherThanRawCookie",
+          "outcome": "Passed",
+          "duration": "00:00:00.0225636",
+          "start": "2026-10-31T10:18:38.7154996+03:00",
+          "end": "2026-10-31T10:18:38.7338432+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/AuthTests.cs",
+      "line": 115
+    },
+    {
+      "id": "TC-06",
+      "module": "auth",
+      "requirements": [
+        "FR-03",
+        "FR-04",
+        "FR-05"
+      ],
+      "title": "Вход → ротация → replay → выход",
+      "data": "reader / Password123!; сохранённая старая refresh cookie",
+      "steps": [
+        "Зарегистрироваться и войти.",
+        "Обновить сеанс действующей cookie.",
+        "Повторить старую cookie независимым клиентом.",
+        "Выполнить logout, refresh после logout и повторный logout.",
+        "Проверить таблицу RefreshTokens."
+      ],
+      "expected": "refresh=200; replay=401; logout=200; refresh после выхода=401; повтор logout=200; RefreshTokens пустая.",
+      "method": "Auth_LoginRefreshReplayLogout_PreviousRefreshCannotBeReused",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Auth_LoginRefreshReplayLogout_PreviousRefreshCannotBeReused",
+          "outcome": "Passed",
+          "duration": "00:00:03.1986024",
+          "start": "2026-10-31T10:22:43.5876425+03:00",
+          "end": "2026-10-31T10:22:49.0873411+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 128
+    },
+    {
+      "id": "TC-07",
+      "module": "auth",
+      "requirements": [
+        "FR-06"
+      ],
+      "title": "Защищённые API без JWT",
+      "data": "GET cards, texts/all, decks, translation; JWT отсутствует",
+      "steps": [
+        "Создать HTTP-клиент без Authorization.",
+        "Выполнить каждый GET /api/v1/{path}.",
+        "Проверить статус и счётчик MyMemory-заглушки."
+      ],
+      "expected": "Все четыре маршрута возвращают 401; внешних запросов нет.",
+      "method": "ProtectedEndpoints_WithoutToken_Return401",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.ProtectedEndpoints_WithoutToken_Return401(path: \"decks\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.2594350",
+          "start": "2026-10-31T10:18:37.4979597+03:00",
+          "end": "2026-10-31T10:18:50.0743409+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.ProtectedEndpoints_WithoutToken_Return401(path: \"translation?Word=hello&OriginalLanguage=1&TargetLa\"···)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0184956",
+          "start": "2026-10-31T10:18:53.4643121+03:00",
+          "end": "2026-10-31T10:18:58.4861675+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.ProtectedEndpoints_WithoutToken_Return401(path: \"cards\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0255986",
+          "start": "2026-10-31T10:18:50.1028820+03:00",
+          "end": "2026-10-31T10:18:53.4513770+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.ProtectedEndpoints_WithoutToken_Return401(path: \"texts/all\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0289150",
+          "start": "2026-10-31T10:18:58.4874596+03:00",
+          "end": "2026-10-31T10:19:13.4001953+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 24
+    },
+    {
+      "id": "TC-08",
+      "module": "auth",
+      "requirements": [
+        "FR-03",
+        "NFR-02"
+      ],
+      "title": "Подпись и содержимое JWT",
+      "data": "Тестовый ключ; пользователь с email / без email",
+      "steps": [
+        "Сгенерировать JWT через TokenService.",
+        "Проверить подпись, issuer, audience и срок.",
+        "Сравнить claims с пользователем."
+      ],
+      "expected": "HS256; корректные userId/login/email; срок около 30 минут; проверка подписи успешна.",
+      "method": "Jwt_GeneratedToken_HasValidSignatureOwnerExpiryAndOptionalEmail",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Jwt_GeneratedToken_HasValidSignatureOwnerExpiryAndOptionalEmail(hasEmail: True)",
+          "outcome": "Passed",
+          "duration": "00:00:00.2944030",
+          "start": "2026-10-31T10:18:37.8113370+03:00",
+          "end": "2026-10-31T10:18:37.9833624+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Jwt_GeneratedToken_HasValidSignatureOwnerExpiryAndOptionalEmail(hasEmail: False)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0030042",
+          "start": "2026-10-31T10:18:37.9857140+03:00",
+          "end": "2026-10-31T10:18:37.9864809+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 30
+    },
+    {
+      "id": "TC-09",
+      "module": "auth",
+      "requirements": [
+        "NFR-02"
+      ],
+      "title": "Refresh случайный, URL-safe и хешируется SHA-256",
+      "data": "Два вызова TokenService",
+      "steps": [
+        "Сгенерировать две пары refresh/hash.",
+        "Проверить различие, допустимые символы и длину cookie.",
+        "Независимо вычислить SHA-256 и сравнить."
+      ],
+      "expected": "Cookie различны, состоят из URL-safe символов; сохранённый хеш равен SHA-256.",
+      "method": "Refresh_Generation_ReturnsDistinctUrlSafeCookiesAndSha256Hashes",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Refresh_Generation_ReturnsDistinctUrlSafeCookiesAndSha256Hashes",
+          "outcome": "Passed",
+          "duration": "00:00:00.0147632",
+          "start": "2026-10-31T10:18:38.0655102+03:00",
+          "end": "2026-10-31T10:18:38.0750619+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 57
+    },
+    {
+      "id": "TC-10",
+      "module": "auth",
+      "requirements": [
+        "NFR-03"
+      ],
+      "title": "Secure у refresh cookie по HTTPS",
+      "data": "Валидный пользователь; HTTPS test host",
+      "steps": [
+        "Войти через HTTPS-клиент.",
+        "Разобрать атрибуты Set-Cookie без сохранения токена в отчёт."
+      ],
+      "expected": "Refresh cookie содержит Secure.",
+      "method": "Auth_HttpsLogin_RefreshCookieHasSecureAttribute",
+      "issue": "DEF-10",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Auth_HttpsLogin_RefreshCookieHasSecureAttribute",
+          "outcome": "Failed",
+          "duration": "00:00:02.1268667",
+          "start": "2026-10-31T10:22:20.9025423+03:00",
+          "end": "2026-10-31T10:22:28.4053183+03:00",
+          "message": "Refresh cookie must have Secure on HTTPS (DEF-10).",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Auth_HttpsLogin_RefreshCookieHasSecureAttribute() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 147\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 138
+    },
+    {
+      "id": "TC-11",
+      "module": "auth",
+      "requirements": [
+        "FR-02"
+      ],
+      "title": "Уникальность login на границе PostgreSQL",
+      "data": "Чистая БД с реальной миграцией",
+      "steps": [
+        "Открыть PostgreSQL тестовой БД.",
+        "Прочитать pg_index/pg_attribute для Users.Login.",
+        "Проверить действующий уникальный одноколоночный индекс."
+      ],
+      "expected": "Для Users.Login существует уникальный индекс. Проверка схемы подтверждает защиту на уровне БД; саму гонку HTTP этот кейс не моделирует.",
+      "method": "Registration_LoginUniqueness_IsEnforcedByDatabase",
+      "issue": "DEF-11",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.Lab3AcceptanceTests.Registration_LoginUniqueness_IsEnforcedByDatabase",
+          "outcome": "Failed",
+          "duration": "00:00:00.1519342",
+          "start": "2026-10-31T10:19:48.5468599+03:00",
+          "end": "2026-10-31T10:20:00.0725880+03:00",
+          "message": "Users.Login has no single-column unique index (DEF-11); concurrency protection is absent at the database boundary.",
+          "stack": "   at Wordition.Tests.Integration.Lab3AcceptanceTests.Registration_LoginUniqueness_IsEnforcedByDatabase() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\Lab3AcceptanceTests.cs:line 118\r\n   at Wordition.Tests.Integration.Lab3AcceptanceTests.Registration_LoginUniqueness_IsEnforcedByDatabase() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\Lab3AcceptanceTests.cs:line 118\r\n   at Wordition.Tests.Integration.Lab3AcceptanceTests.Registration_LoginUniqueness_IsEnforcedByDatabase() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\Lab3AcceptanceTests.cs:line 118\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/Lab3AcceptanceTests.cs",
+      "line": 100
+    },
+    {
+      "id": "TC-12",
+      "module": "decks",
+      "requirements": [
+        "FR-07"
+      ],
+      "title": "Отклонение пустого и пробельного имени колоды",
+      "data": "name=пустая строка / три пробела",
+      "steps": [
+        "Войти.",
+        "POST /api/v1/decks с каждым именем."
+      ],
+      "expected": "400; колода не должна создаваться.",
+      "method": "Deck_EmptyOrWhitespaceName_Return400",
+      "issue": "DEF-05",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Deck_EmptyOrWhitespaceName_Return400(name: \"\")",
+          "outcome": "Failed",
+          "duration": "00:00:01.1866270",
+          "start": "2026-10-31T10:21:55.6784924+03:00",
+          "end": "2026-10-31T10:22:09.9035055+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   Created",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Deck_EmptyOrWhitespaceName_Return400(String name) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 44\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Deck_EmptyOrWhitespaceName_Return400(name: \"   \")",
+          "outcome": "Failed",
+          "duration": "00:00:04.4476159",
+          "start": "2026-10-31T10:21:40.0392521+03:00",
+          "end": "2026-10-31T10:21:55.6708520+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   Created",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Deck_EmptyOrWhitespaceName_Return400(String name) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 44\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 37
+    },
+    {
+      "id": "TC-13",
+      "module": "decks",
+      "requirements": [
+        "FR-07",
+        "FR-08",
+        "FR-18"
+      ],
+      "title": "Статистика трёх состояний и изоляция списка колод",
+      "data": "У A три карточки Learning/Review/Relearning; у B отдельная колода",
+      "steps": [
+        "Создать колоду A и три карточки; состояния двух карточек подготовить в тестовой БД.",
+        "Создать колоду B.",
+        "Получить колоду A, список колод A и карточки выбранной колоды."
+      ],
+      "expected": "Создание колоды даёт 201 и GUID; счётчики 3/1/1/1; список A содержит только свою колоду; возвращаются три ожидаемых GUID карточек.",
+      "method": "Deck_ThreeStates_CountsAndListsOnlyOwnerCards",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.Lab3AcceptanceTests.Deck_ThreeStates_CountsAndListsOnlyOwnerCards",
+          "outcome": "Passed",
+          "duration": "00:00:10.4217281",
+          "start": "2026-10-31T10:18:37.8133714+03:00",
+          "end": "2026-10-31T10:18:58.2893805+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/Lab3AcceptanceTests.cs",
+      "line": 16
+    },
+    {
+      "id": "TC-14",
+      "module": "decks",
+      "requirements": [
+        "FR-08",
+        "FR-09",
+        "FR-14",
+        "FR-15"
+      ],
+      "title": "Чужие тексты и колоды недоступны",
+      "data": "Объекты A; отдельный вошедший B",
+      "steps": [
+        "Создать текст и колоду A.",
+        "Клиентом B прочитать/удалить колоду и прочитать/изменить/удалить текст.",
+        "Получить список текстов B и перечитать текст A."
+      ],
+      "expected": "Все операции B по чужим GUID дают 404; список B пуст; заглавие текста A не изменилось.",
+      "method": "TextAndDeck_ForeignUser_CannotReadEditOrDelete",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.TextAndDeck_ForeignUser_CannotReadEditOrDelete",
+          "outcome": "Passed",
+          "duration": "00:00:03.9597585",
+          "start": "2026-10-31T10:22:42.1706244+03:00",
+          "end": "2026-10-31T10:22:49.0990298+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 108
+    },
+    {
+      "id": "TC-15",
+      "module": "decks",
+      "requirements": [
+        "FR-09",
+        "FR-16"
+      ],
+      "title": "Отсутствующая колода не меняет данные",
+      "data": "Моки; отсутствующий GUID; get / delete / create-card",
+      "steps": [
+        "Вернуть null из репозитория колод.",
+        "Вызвать соответствующий обработчик.",
+        "Проверить исключение и отсутствие SaveAsync."
+      ],
+      "expected": "NotFoundException; данные не сохраняются.",
+      "method": "MissingDeck_ThrowsAndDoesNotWrite",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.MissingDeck_ThrowsAndDoesNotWrite(operation: \"get\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0093337",
+          "start": "2026-10-31T10:18:38.1046816+03:00",
+          "end": "2026-10-31T10:18:38.1119313+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.MissingDeck_ThrowsAndDoesNotWrite(operation: \"add-card\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0190023",
+          "start": "2026-10-31T10:18:38.0748361+03:00",
+          "end": "2026-10-31T10:18:38.0914018+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.MissingDeck_ThrowsAndDoesNotWrite(operation: \"delete\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0106736",
+          "start": "2026-10-31T10:18:38.0938628+03:00",
+          "end": "2026-10-31T10:18:38.1022673+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TextAndCardTests.cs",
+      "line": 157
+    },
+    {
+      "id": "TC-16",
+      "module": "decks",
+      "requirements": [
+        "FR-08",
+        "FR-09",
+        "FR-18",
+        "FR-20",
+        "FR-21"
+      ],
+      "title": "Перенос между своими колодами и каскадное удаление",
+      "data": "Две колоды A; одна повторённая карточка с журналом",
+      "steps": [
+        "Создать карточку и выполнить Easy.",
+        "Изменить слово/перевод и DeckId на свою вторую колоду.",
+        "Сравнить расписание до/после; прочитать списки и статистику.",
+        "Удалить вторую колоду; проверить GET карточки и журнал БД."
+      ],
+      "expected": "PUT=204; содержимое и DeckId изменены, State/Due сохранены; счётчики корректны; DELETE=204; карточка=404 и журнал удалён.",
+      "method": "CardCrud_MoveBetweenOwnDecks_DeleteDeckCascadesCardAndReviewLog",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.CardCrud_MoveBetweenOwnDecks_DeleteDeckCascadesCardAndReviewLog",
+          "outcome": "Passed",
+          "duration": "00:00:05.0928862",
+          "start": "2026-10-31T10:22:34.7452862+03:00",
+          "end": "2026-10-31T10:22:43.5850047+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 184
+    },
+    {
+      "id": "TC-17",
+      "module": "texts",
+      "requirements": [
+        "FR-10"
+      ],
+      "title": "Границы Title при создании текста",
+      "data": "Title длиной 0 / 1 / 100 / 101; Text=Hello world!; Language=1",
+      "steps": [
+        "Войти.",
+        "Для каждой длины POST multipart /api/v1/texts.",
+        "Проверить статус и число Texts в БД."
+      ],
+      "expected": "0/101 →400 и нет записи; 1/100 →201 и одна запись.",
+      "method": "Text_TitleLength_ValidatesBothBoundaries",
+      "priority": "M",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Text_TitleLength_ValidatesBothBoundaries(length: 101, status: 400)",
+          "outcome": "Passed",
+          "duration": "00:00:01.1717636",
+          "start": "2026-10-31T10:20:37.3311403+03:00",
+          "end": "2026-10-31T10:20:47.1254434+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Text_TitleLength_ValidatesBothBoundaries(length: 1, status: 201)",
+          "outcome": "Passed",
+          "duration": "00:00:06.2735333",
+          "start": "2026-10-31T10:20:17.0903493+03:00",
+          "end": "2026-10-31T10:20:27.3909217+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Text_TitleLength_ValidatesBothBoundaries(length: 100, status: 201)",
+          "outcome": "Passed",
+          "duration": "00:00:01.2638202",
+          "start": "2026-10-31T10:20:47.1266225+03:00",
+          "end": "2026-10-31T10:20:55.7727377+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Text_TitleLength_ValidatesBothBoundaries(length: 0, status: 400)",
+          "outcome": "Passed",
+          "duration": "00:00:05.4917894",
+          "start": "2026-10-31T10:20:27.3931091+03:00",
+          "end": "2026-10-31T10:20:37.3267378+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 220
+    },
+    {
+      "id": "TC-18",
+      "module": "texts",
+      "requirements": [
+        "FR-11"
+      ],
+      "title": "TXT в UTF-8 имеет приоритет над Text",
+      "data": "File=reading.TXT с Hello мир!; поле Text=ignored",
+      "steps": [
+        "Войти и отправить форму с File и Text.",
+        "GET созданного текста; объединить Content токенов."
+      ],
+      "expected": "201; прочитано Hello мир!, а не ignored; кириллица сохранена.",
+      "method": "UploadTxt_FileOverridesTextAndPreservesUtf8",
+      "priority": "M",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.UploadTxt_FileOverridesTextAndPreservesUtf8",
+          "outcome": "Passed",
+          "duration": "00:00:01.6088639",
+          "start": "2026-10-31T10:22:52.6392615+03:00",
+          "end": "2026-10-31T10:22:56.7033112+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 200
+    },
+    {
+      "id": "TC-19",
+      "module": "texts",
+      "requirements": [
+        "FR-11"
+      ],
+      "title": "Извлечение текста из корректного DOCX",
+      "data": "В памяти ZIP/DOCX с абзацем Hello world!",
+      "steps": [
+        "Создать минимальный корректный DOCX.",
+        "Передать поток DocxReaderStrategy.ReadFile.",
+        "Сравнить извлечённую строку."
+      ],
+      "expected": "Результат содержит Hello world!; это модульная проверка ридера, не HTTP-загрузка.",
+      "method": "DocxReader_ValidDocument_ExtractsParagraphText",
+      "level": "Unit",
+      "issue": "DEF-01",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.KnownTokenizerDefects.DocxReader_ValidDocument_ExtractsParagraphText",
+          "outcome": "Failed",
+          "duration": "00:00:00.0189667",
+          "start": "2026-10-31T10:18:37.6934720+03:00",
+          "end": "2026-10-31T10:18:37.6937697+03:00",
+          "message": "Assert.Contains() Failure: Sub-string not found\r\nString:    \"\"\r\nNot found: \"Hello world!\"",
+          "stack": "   at Wordition.Tests.Unit.KnownTokenizerDefects.DocxReader_ValidDocument_ExtractsParagraphText() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Unit\\KnownTokenizerDefects.cs:line 37\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Unit/KnownTokenizerDefects.cs",
+      "line": 29
+    },
+    {
+      "id": "TC-20",
+      "module": "texts",
+      "requirements": [
+        "FR-12",
+        "FR-27"
+      ],
+      "title": "Недопустимое расширение файла",
+      "data": "bad.pdf / noextension; байты 01 02 03",
+      "steps": [
+        "Войти.",
+        "POST multipart /api/v1/texts с файлом каждого типа."
+      ],
+      "expected": "400 для обоих файлов.",
+      "method": "Text_InvalidFileExtension_Return400",
+      "issue": "DEF-06",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Text_InvalidFileExtension_Return400(filename: \"noextension\")",
+          "outcome": "Failed",
+          "duration": "00:00:01.1618275",
+          "start": "2026-10-31T10:20:00.0724842+03:00",
+          "end": "2026-10-31T10:20:13.7401901+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Text_InvalidFileExtension_Return400(String filename) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 95\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Text_InvalidFileExtension_Return400(filename: \"bad.pdf\")",
+          "outcome": "Failed",
+          "duration": "00:00:03.8756002",
+          "start": "2026-10-31T10:19:48.6150203+03:00",
+          "end": "2026-10-31T10:20:00.0571445+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Text_InvalidFileExtension_Return400(String filename) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 95\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 86
+    },
+    {
+      "id": "TC-21",
+      "module": "texts",
+      "requirements": [
+        "FR-12"
+      ],
+      "title": "Лимит текста, извлечённого из TXT",
+      "data": "large.txt: 1 000 001 символ a",
+      "steps": [
+        "Войти.",
+        "Загрузить large.txt через POST /api/v1/texts.",
+        "Проверить статус; при успешном отказе проверить отсутствие записи."
+      ],
+      "expected": "400 и отсутствие созданного Text.",
+      "method": "Text_ImportedContentAboveLimit_Return400WithoutSaving",
+      "issue": "DEF-06",
+      "priority": "M",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.Lab3AcceptanceTests.Text_ImportedContentAboveLimit_Return400WithoutSaving",
+          "outcome": "Failed",
+          "duration": "00:00:06.6159915",
+          "start": "2026-10-31T10:19:14.0099011+03:00",
+          "end": "2026-10-31T10:19:29.8556421+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   Created",
+          "stack": "   at Wordition.Tests.Integration.Lab3AcceptanceTests.Text_ImportedContentAboveLimit_Return400WithoutSaving() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\Lab3AcceptanceTests.cs:line 135\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/Lab3AcceptanceTests.cs",
+      "line": 124
+    },
+    {
+      "id": "TC-22",
+      "module": "texts",
+      "requirements": [
+        "FR-13"
+      ],
+      "title": "Токены поддерживаемого текста и смещения",
+      "data": "Пустая строка; Hello world!; 123 45; CRLF",
+      "steps": [
+        "Вызвать TextTokenizer.Tokenize для каждого входа.",
+        "Соединить Content и проверить Position/типы."
+      ],
+      "expected": "Исходная строка восстановлена точно; смещения указывают на соответствующие фрагменты.",
+      "method": "Tokenizer_SupportedInput_PreservesContentOffsetsAndTypes",
+      "level": "Unit",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Tokenizer_SupportedInput_PreservesContentOffsetsAndTypes(text: \"Hello world!\", count: 4)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0651507",
+          "start": "2026-10-31T10:18:37.9992787+03:00",
+          "end": "2026-10-31T10:18:38.0592821+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Tokenizer_SupportedInput_PreservesContentOffsetsAndTypes(text: \"\", count: 0)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0044071",
+          "start": "2026-10-31T10:18:37.9890394+03:00",
+          "end": "2026-10-31T10:18:37.9913777+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Tokenizer_SupportedInput_PreservesContentOffsetsAndTypes(text: \"\\r\\n\", count: 1)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0001113",
+          "start": "2026-10-31T10:18:37.9967549+03:00",
+          "end": "2026-10-31T10:18:37.9969708+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.Tokenizer_SupportedInput_PreservesContentOffsetsAndTypes(text: \"123 45\", count: 3)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0020966",
+          "start": "2026-10-31T10:18:37.9939173+03:00",
+          "end": "2026-10-31T10:18:37.9941526+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 77
+    },
+    {
+      "id": "TC-23",
+      "module": "texts",
+      "requirements": [
+        "FR-13"
+      ],
+      "title": "Одиночные буквы и сложная пунктуация без потерь",
+      "data": "I; a; Hello: (world);; I am a student: (hello); can't!",
+      "steps": [
+        "Передать каждую строку в TextTokenizer.Tokenize.",
+        "Соединить токены без добавления символов.",
+        "Сравнить с исходной строкой."
+      ],
+      "expected": "Все символы исходного текста сохранены.",
+      "method": "Tokenizer_AnySupportedReadingText_MustNotLoseCharacters",
+      "level": "Unit",
+      "issue": "DEF-02",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(text: \"I\")",
+          "outcome": "Failed",
+          "duration": "00:00:00.0002348",
+          "start": "2026-10-31T10:18:37.6025248+03:00",
+          "end": "2026-10-31T10:18:37.6026893+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n           ↓ (pos 0)\r\nExpected: \"I\"\r\nActual:   \"\"",
+          "stack": "   at Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(String text) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Unit\\KnownTokenizerDefects.cs:line 24\r\n   at InvokeStub_KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(Object, Span`1)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)"
+        },
+        {
+          "name": "Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(text: \"a\")",
+          "outcome": "Failed",
+          "duration": "00:00:00.0009250",
+          "start": "2026-10-31T10:18:37.5878876+03:00",
+          "end": "2026-10-31T10:18:37.5882971+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n           ↓ (pos 0)\r\nExpected: \"a\"\r\nActual:   \"\"",
+          "stack": "   at Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(String text) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Unit\\KnownTokenizerDefects.cs:line 24\r\n   at InvokeStub_KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(Object, Span`1)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)"
+        },
+        {
+          "name": "Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(text: \"I am a student: (hello); can't!\")",
+          "outcome": "Failed",
+          "duration": "00:00:00.0462876",
+          "start": "2026-10-31T10:18:37.4983213+03:00",
+          "end": "2026-10-31T10:18:37.5114717+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n           ↓ (pos 0)\r\nExpected: \"I am a student: (hello); can't!\"\r\nActual:   \" am  student hello can!\"\r\n           ↑ (pos 0)",
+          "stack": "   at Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(String text) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Unit\\KnownTokenizerDefects.cs:line 24\r\n   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)\r\n   at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)"
+        },
+        {
+          "name": "Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(text: \"Hello: (world);\")",
+          "outcome": "Failed",
+          "duration": "00:00:00.0004215",
+          "start": "2026-10-31T10:18:37.5965272+03:00",
+          "end": "2026-10-31T10:18:37.5968111+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n                ↓ (pos 5)\r\nExpected: \"Hello: (world);\"\r\nActual:   \"Hello world\"\r\n                ↑ (pos 5)",
+          "stack": "   at Wordition.Tests.Unit.KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(String text) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Unit\\KnownTokenizerDefects.cs:line 24\r\n   at InvokeStub_KnownTokenizerDefects.Tokenizer_AnySupportedReadingText_MustNotLoseCharacters(Object, Span`1)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Unit/KnownTokenizerDefects.cs",
+      "line": 19
+    },
+    {
+      "id": "TC-24",
+      "module": "texts",
+      "requirements": [
+        "FR-10",
+        "FR-13",
+        "FR-14",
+        "FR-15"
+      ],
+      "title": "Создание → изменение → список → удаление текста",
+      "data": "Reading / Hello world!; затем Updated / Hello again!",
+      "steps": [
+        "POST multipart нового текста.",
+        "PUT формы с новым заглавием и содержимым.",
+        "GET текста и списка; сравнить CreatedAt.",
+        "DELETE и повторный GET."
+      ],
+      "expected": "Создание=201, изменение=200; новое содержимое и прежний CreatedAt; один объект в списке; DELETE=200, затем GET=404.",
+      "method": "TextCrud_CreateEditReadDelete_PreservesCreationDateAndEndsIn404",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.TextCrud_CreateEditReadDelete_PreservesCreationDateAndEndsIn404",
+          "outcome": "Passed",
+          "duration": "00:00:07.1078758",
+          "start": "2026-10-31T10:20:27.3907499+03:00",
+          "end": "2026-10-31T10:20:37.3266241+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 157
+    },
+    {
+      "id": "TC-25",
+      "module": "texts",
+      "requirements": [
+        "FR-14",
+        "FR-15"
+      ],
+      "title": "Обработчики текстов сохраняют владельца и CreatedAt",
+      "data": "Моки; текст с CreatedAt двухдневной давности",
+      "steps": [
+        "Вызвать создание, список, чтение, изменение и удаление через обработчики.",
+        "Проверить переданную на обновление сущность и число сохранений."
+      ],
+      "expected": "UserId, Id и CreatedAt сохраняются; удаляется заданный GUID; SaveAsync вызван три раза.",
+      "method": "TextOperations_WithMockRepository_KeepOwnerAndCreationDate",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.TextOperations_WithMockRepository_KeepOwnerAndCreationDate",
+          "outcome": "Passed",
+          "duration": "00:00:00.5504868",
+          "start": "2026-10-31T10:18:37.4984571+03:00",
+          "end": "2026-10-31T10:18:37.9702750+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TextAndCardTests.cs",
+      "line": 22
+    },
+    {
+      "id": "TC-26",
+      "module": "texts",
+      "requirements": [
+        "FR-15",
+        "FR-27"
+      ],
+      "title": "Несуществующий текст: чтение, изменение, удаление",
+      "data": "Моки; неизвестный GUID; get / update / delete",
+      "steps": [
+        "Настроить отсутствие текста.",
+        "Вызвать каждую операцию.",
+        "Проверить исключение и SaveAsync."
+      ],
+      "expected": "NotFoundException с GUID; сохранений нет.",
+      "method": "TextOperations_MissingText_ThrowWithoutSaving",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.TextOperations_MissingText_ThrowWithoutSaving(operation: \"get\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0198927",
+          "start": "2026-10-31T10:18:38.0430298+03:00",
+          "end": "2026-10-31T10:18:38.0657573+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.TextOperations_MissingText_ThrowWithoutSaving(operation: \"delete\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0050063",
+          "start": "2026-10-31T10:18:38.0701558+03:00",
+          "end": "2026-10-31T10:18:38.0721115+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.TextOperations_MissingText_ThrowWithoutSaving(operation: \"update\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0061243",
+          "start": "2026-10-31T10:18:38.0678059+03:00",
+          "end": "2026-10-31T10:18:38.0679961+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TextAndCardTests.cs",
+      "line": 58
+    },
+    {
+      "id": "TC-27",
+      "module": "cards",
+      "requirements": [
+        "FR-16",
+        "FR-27"
+      ],
+      "title": "Создание карточки в отсутствующей колоде",
+      "data": "Новый случайный DeckId",
+      "steps": [
+        "Войти.",
+        "POST /api/v1/cards с неизвестным DeckId.",
+        "Проверить Cards и Words в БД."
+      ],
+      "expected": "404; Cards и Words пустые.",
+      "method": "CreateCard_MissingDeck_Return404WithoutInsertingWords",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.CreateCard_MissingDeck_Return404WithoutInsertingWords",
+          "outcome": "Passed",
+          "duration": "00:00:01.4604672",
+          "start": "2026-10-31T10:22:49.1206518+03:00",
+          "end": "2026-10-31T10:22:52.6365803+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 133
+    },
+    {
+      "id": "TC-28",
+      "module": "cards",
+      "requirements": [
+        "FR-16",
+        "NFR-01"
+      ],
+      "title": "Создание карточки в чужой колоде",
+      "data": "Пользователи A/B; колода B",
+      "steps": [
+        "Войти A и B отдельными клиентами.",
+        "Клиентом A создать карточку с DeckId пользователя B.",
+        "Проверить Cards в БД."
+      ],
+      "expected": "404; карточка не создана.",
+      "method": "Card_CreateInForeignDeck_Return404WithoutInserting",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.Lab3AcceptanceTests.Card_CreateInForeignDeck_Return404WithoutInserting",
+          "outcome": "Passed",
+          "duration": "00:00:06.9061130",
+          "start": "2026-10-31T10:18:58.3370875+03:00",
+          "end": "2026-10-31T10:19:14.0070858+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/Lab3AcceptanceTests.cs",
+      "line": 80
+    },
+    {
+      "id": "TC-29",
+      "module": "cards",
+      "requirements": [
+        "FR-16",
+        "FR-17",
+        "FR-18"
+      ],
+      "title": "Начальное состояние и списки двух колод",
+      "data": "Две свои колоды; карточка hello / привет в каждой",
+      "steps": [
+        "Создать первую карточку между отметками времени before/after.",
+        "Создать вторую карточку в другой колоде.",
+        "GET первой, всех карточек и карточек первой колоды."
+      ],
+      "expected": "Learning, LastReviewedAt=null; Due в окне before−5s..after+5s; четыре неотрицательных интервала; слово и перевод совпадают; общий список содержит две, выбранная колода одну карточку.",
+      "method": "Card_NewCardAndTwoDeckLists_PreserveInitialFieldsAndScope",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.Lab3AcceptanceTests.Card_NewCardAndTwoDeckLists_PreserveInitialFieldsAndScope",
+          "outcome": "Passed",
+          "duration": "00:00:09.0219262",
+          "start": "2026-10-31T10:19:29.8584638+03:00",
+          "end": "2026-10-31T10:19:48.5437864+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/Lab3AcceptanceTests.cs",
+      "line": 49
+    },
+    {
+      "id": "TC-30",
+      "module": "cards",
+      "requirements": [
+        "FR-18",
+        "FR-20",
+        "FR-21",
+        "FR-23",
+        "NFR-01"
+      ],
+      "title": "Чужую карточку нельзя читать, менять, удалять или повторять",
+      "data": "Карточка A; клиент B; get/edit/delete/review",
+      "steps": [
+        "Создать карточку A.",
+        "Клиентом B выполнить каждую операцию по GUID карточки A.",
+        "Проверить карточку A, журнал и общий список B."
+      ],
+      "expected": "Все операции дают 404; карточка A сохранена; чужой журнал не появляется, список B пуст.",
+      "method": "Card_ForeignUser_CannotAccessOrMutate",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Card_ForeignUser_CannotAccessOrMutate(operation: \"review\")",
+          "outcome": "Passed",
+          "duration": "00:00:07.7869892",
+          "start": "2026-10-31T10:20:01.5128161+03:00",
+          "end": "2026-10-31T10:20:17.0862485+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Card_ForeignUser_CannotAccessOrMutate(operation: \"delete\")",
+          "outcome": "Passed",
+          "duration": "00:00:08.3354731",
+          "start": "2026-10-31T10:19:48.5298630+03:00",
+          "end": "2026-10-31T10:20:01.5087344+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Card_ForeignUser_CannotAccessOrMutate(operation: \"edit\")",
+          "outcome": "Passed",
+          "duration": "00:00:13.0142325",
+          "start": "2026-10-31T10:19:13.4035696+03:00",
+          "end": "2026-10-31T10:19:30.1342963+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Card_ForeignUser_CannotAccessOrMutate(operation: \"get\")",
+          "outcome": "Passed",
+          "duration": "00:00:09.2395955",
+          "start": "2026-10-31T10:19:30.1359446+03:00",
+          "end": "2026-10-31T10:19:48.5241672+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 82
+    },
+    {
+      "id": "TC-31",
+      "module": "cards",
+      "requirements": [
+        "FR-16",
+        "FR-27"
+      ],
+      "title": "Длина слова и перевода за пределами БД",
+      "data": "Word: 21 символ / Translation: 31 символ",
+      "steps": [
+        "Войти и создать свою колоду.",
+        "POST /api/v1/cards с каждым превышением."
+      ],
+      "expected": "400 до сохранения, а не внутренняя ошибка.",
+      "method": "Card_FieldExceedingDatabaseLimit_Return400InsteadOf500",
+      "issue": "DEF-06",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Card_FieldExceedingDatabaseLimit_Return400InsteadOf500(field: \"translation\")",
+          "outcome": "Failed",
+          "duration": "00:00:06.7047573",
+          "start": "2026-10-31T10:19:29.8553735+03:00",
+          "end": "2026-10-31T10:19:48.6114236+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Card_FieldExceedingDatabaseLimit_Return400InsteadOf500(String field) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 79\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Card_FieldExceedingDatabaseLimit_Return400InsteadOf500(field: \"word\")",
+          "outcome": "Failed",
+          "duration": "00:00:06.9862228",
+          "start": "2026-10-31T10:19:13.4294268+03:00",
+          "end": "2026-10-31T10:19:29.8288317+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Card_FieldExceedingDatabaseLimit_Return400InsteadOf500(String field) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 79\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 69
+    },
+    {
+      "id": "TC-32",
+      "module": "cards",
+      "requirements": [
+        "FR-20",
+        "NFR-01"
+      ],
+      "title": "Перенос своей карточки в чужую колоду запрещён",
+      "data": "Карточка A; целевая колода B",
+      "steps": [
+        "Создать карточку A и колоду B.",
+        "Клиентом A выполнить PUT карточки с DeckId B.",
+        "При отказе перечитать исходную карточку."
+      ],
+      "expected": "404; исходная колода карточки сохранена.",
+      "method": "Card_MoveToForeignDeck_Return404AndPreserveOwnerCollection",
+      "issue": "DEF-03",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Card_MoveToForeignDeck_Return404AndPreserveOwnerCollection",
+          "outcome": "Failed",
+          "duration": "00:00:05.8597241",
+          "start": "2026-10-31T10:20:41.0410072+03:00",
+          "end": "2026-10-31T10:20:55.8096037+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: NotFound\r\nActual:   NoContent",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Card_MoveToForeignDeck_Return404AndPreserveOwnerCollection() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 61\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 49
+    },
+    {
+      "id": "TC-33",
+      "module": "cards",
+      "requirements": [
+        "FR-19"
+      ],
+      "title": "Окно Due и выбранная колода",
+      "data": "Due=now−1 / now+19 / now+21 минут; другая колода с карточкой",
+      "steps": [
+        "Создать две колоды и подготовить Due тестовой карточки через БД.",
+        "GET /api/v1/decks/{first}/cards/due.",
+        "Проверить наличие тестовой карточки и DeckId результатов."
+      ],
+      "expected": "−1 и +19 включены; +21 исключена; карточек другой колоды нет. Точная граница +20 этим кейсом не измеряется.",
+      "method": "DueCards_DueTime_FiltersWindowAndDeck",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.DueCards_DueTime_FiltersWindowAndDeck(minutes: 21, expected: False)",
+          "outcome": "Passed",
+          "duration": "00:00:07.7508079",
+          "start": "2026-10-31T10:21:40.0094808+03:00",
+          "end": "2026-10-31T10:21:56.1692204+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.DueCards_DueTime_FiltersWindowAndDeck(minutes: 19, expected: True)",
+          "outcome": "Passed",
+          "duration": "00:00:07.7781904",
+          "start": "2026-10-31T10:21:22.9665934+03:00",
+          "end": "2026-10-31T10:21:40.0062393+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.DueCards_DueTime_FiltersWindowAndDeck(minutes: -1, expected: True)",
+          "outcome": "Passed",
+          "duration": "00:00:07.5470736",
+          "start": "2026-10-31T10:21:05.8916264+03:00",
+          "end": "2026-10-31T10:21:22.9585662+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 150
+    },
+    {
+      "id": "TC-34",
+      "module": "cards",
+      "requirements": [
+        "FR-16",
+        "FR-18",
+        "FR-20",
+        "FR-23",
+        "FR-24"
+      ],
+      "title": "Обработчик review сохраняет результат планировщика и один журнал",
+      "data": "Моки репозиториев и IScheduler; детерминированный Review",
+      "steps": [
+        "Выполнить операции карточки через обработчики.",
+        "Вызвать review с Good и duration=100.",
+        "Проверить маппинг, журнал и сохранения."
+      ],
+      "expected": "Результат State=Review, Stability=3, Difficulty=4; один журнал с правильными Rating/duration; сохранения соответствуют операциям.",
+      "method": "CardOperations_MockedScheduler_PersistsMappedReviewAndOneLog",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.CardOperations_MockedScheduler_PersistsMappedReviewAndOneLog",
+          "outcome": "Passed",
+          "duration": "00:00:00.1227966",
+          "start": "2026-10-31T10:18:38.1144698+03:00",
+          "end": "2026-10-31T10:18:38.2348949+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TextAndCardTests.cs",
+      "line": 81
+    },
+    {
+      "id": "TC-35",
+      "module": "cards",
+      "requirements": [
+        "FR-18",
+        "FR-20",
+        "FR-21",
+        "FR-23",
+        "FR-27"
+      ],
+      "title": "Отсутствующая карточка не вызывает планировщик",
+      "data": "Моки; get / update / delete / review; неизвестный GUID",
+      "steps": [
+        "Настроить GetCardAsync=null.",
+        "Вызвать каждую операцию.",
+        "Проверить исключение, планировщик и SaveAsync."
+      ],
+      "expected": "NotFoundException; планировщик и сохранение не вызываются.",
+      "method": "CardOperations_MissingCard_DoNotCallSchedulerOrSave",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.CardOperations_MissingCard_DoNotCallSchedulerOrSave(operation: \"delete\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0265441",
+          "start": "2026-10-31T10:18:37.9730386+03:00",
+          "end": "2026-10-31T10:18:37.9995386+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.CardOperations_MissingCard_DoNotCallSchedulerOrSave(operation: \"get\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0099351",
+          "start": "2026-10-31T10:18:38.0171031+03:00",
+          "end": "2026-10-31T10:18:38.0253265+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.CardOperations_MissingCard_DoNotCallSchedulerOrSave(operation: \"update\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0178498",
+          "start": "2026-10-31T10:18:38.0042051+03:00",
+          "end": "2026-10-31T10:18:38.0151225+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TextAndCardTests.CardOperations_MissingCard_DoNotCallSchedulerOrSave(operation: \"review\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0148985",
+          "start": "2026-10-31T10:18:38.0276269+03:00",
+          "end": "2026-10-31T10:18:38.0404259+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TextAndCardTests.cs",
+      "line": 129
+    },
+    {
+      "id": "TC-36",
+      "module": "cards",
+      "requirements": [
+        "FR-22",
+        "FR-23",
+        "FR-24"
+      ],
+      "title": "Четыре допустимых оценки и нулевая длительность",
+      "data": "Новая карточка; rating=1/2/3/4, reviewDuration=0",
+      "steps": [
+        "Для каждой оценки создать новую карточку.",
+        "PUT /api/v1/cards/{id}/review.",
+        "Проверить ответ, State и число журналов."
+      ],
+      "expected": "200; 1/2/3 сохраняют Learning, 4 переводит в Review; ровно один журнал на review.",
+      "method": "Review_NewCard_UsesAllFourValidRatings",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_NewCard_UsesAllFourValidRatings(rating: 1, expected: Learning)",
+          "outcome": "Passed",
+          "duration": "00:00:02.6469014",
+          "start": "2026-10-31T10:20:58.7411326+03:00",
+          "end": "2026-10-31T10:21:15.5978814+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_NewCard_UsesAllFourValidRatings(rating: 2, expected: Learning)",
+          "outcome": "Passed",
+          "duration": "00:00:02.6775121",
+          "start": "2026-10-31T10:20:47.2871360+03:00",
+          "end": "2026-10-31T10:20:58.7293696+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_NewCard_UsesAllFourValidRatings(rating: 4, expected: Review)",
+          "outcome": "Passed",
+          "duration": "00:00:07.0119938",
+          "start": "2026-10-31T10:21:15.6075486+03:00",
+          "end": "2026-10-31T10:21:36.6079179+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_NewCard_UsesAllFourValidRatings(rating: 3, expected: Learning)",
+          "outcome": "Passed",
+          "duration": "00:00:02.7104038",
+          "start": "2026-10-31T10:20:37.3310534+03:00",
+          "end": "2026-10-31T10:20:47.2854216+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 88
+    },
+    {
+      "id": "TC-37",
+      "module": "cards",
+      "requirements": [
+        "FR-23",
+        "FR-24"
+      ],
+      "title": "Петли Review/Relearning и возврат в Review",
+      "data": "Review + Hard/Good/Easy; Relearning + Again/Hard/Good/Easy",
+      "steps": [
+        "Достичь исходного состояния HTTP-оценками.",
+        "Выполнить очередной review.",
+        "Сравнить State с таблицей жизненного цикла и прирост журнала."
+      ],
+      "expected": "Review сохраняется; Relearning остаётся при Again/Hard, переходит в Review при Good/Easy; журнал +1.",
+      "method": "Review_ExistingState_TransitionsAccordingToLifecycle",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Relearning, rating: Good, expected: Review)",
+          "outcome": "Passed",
+          "duration": "00:00:08.3079825",
+          "start": "2026-10-31T10:18:53.7177137+03:00",
+          "end": "2026-10-31T10:19:11.6255630+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Review, rating: Easy, expected: Review)",
+          "outcome": "Passed",
+          "duration": "00:00:07.9529987",
+          "start": "2026-10-31T10:18:37.4982234+03:00",
+          "end": "2026-10-31T10:18:53.7158980+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Relearning, rating: Easy, expected: Review)",
+          "outcome": "Passed",
+          "duration": "00:00:07.4063611",
+          "start": "2026-10-31T10:20:00.2071024+03:00",
+          "end": "2026-10-31T10:20:15.7139698+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Relearning, rating: Hard, expected: Relearning)",
+          "outcome": "Passed",
+          "duration": "00:00:09.5247624",
+          "start": "2026-10-31T10:19:29.8285459+03:00",
+          "end": "2026-10-31T10:19:48.5657904+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Relearning, rating: Again, expected: Relearning)",
+          "outcome": "Passed",
+          "duration": "00:00:08.0305201",
+          "start": "2026-10-31T10:20:15.7160848+03:00",
+          "end": "2026-10-31T10:20:27.3876081+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Review, rating: Hard, expected: Review)",
+          "outcome": "Passed",
+          "duration": "00:00:08.0032478",
+          "start": "2026-10-31T10:19:48.5671499+03:00",
+          "end": "2026-10-31T10:20:00.2055491+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.Review_ExistingState_TransitionsAccordingToLifecycle(initial: Review, rating: Good, expected: Review)",
+          "outcome": "Passed",
+          "duration": "00:00:08.0026341",
+          "start": "2026-10-31T10:19:11.6453278+03:00",
+          "end": "2026-10-31T10:19:29.8223629+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 23
+    },
+    {
+      "id": "TC-38",
+      "module": "cards",
+      "requirements": [
+        "FR-17",
+        "FR-23",
+        "FR-24"
+      ],
+      "title": "Полный цикл Good → Good → Again → Good",
+      "data": "Новая карточка; длительности 100,101,102,103",
+      "steps": [
+        "Проверить Learning и LastReviewedAt=null.",
+        "Последовательно выполнить четыре review.",
+        "После каждого сравнить HTTP/БД, дату Due, параметры памяти и журнал."
+      ],
+      "expected": "Learning→Learning→Review→Relearning→Review; Due после LastReviewedAt; поля сохраняются; ровно один журнал с правильными значениями на шаг.",
+      "method": "CardLifecycle_GoodGoodAgainGood_TransitionsAndPersistsOneLogPerReview",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.CardLifecycle_GoodGoodAgainGood_TransitionsAndPersistsOneLogPerReview",
+          "outcome": "Passed",
+          "duration": "00:00:06.4187540",
+          "start": "2026-10-31T10:22:24.7808209+03:00",
+          "end": "2026-10-31T10:22:34.7419430+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 47
+    },
+    {
+      "id": "TC-39",
+      "module": "cards",
+      "requirements": [
+        "FR-21",
+        "FR-24"
+      ],
+      "title": "Удаление из каждого сохраняемого состояния",
+      "data": "State=1/2/3; карточка с журналом",
+      "steps": [
+        "Создать карточку, выполнить review и подготовить выбранный State в БД.",
+        "DELETE /api/v1/cards/{id}.",
+        "GET карточки и чтение журнала БД."
+      ],
+      "expected": "DELETE=204; GET=404; журнал удалён во всех трёх исходных состояниях.",
+      "method": "DeleteCard_FromEveryPersistedState_ReachesTerminalAbsenceAndDeletesLogs",
+      "level": "Scenario",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.DeleteCard_FromEveryPersistedState_ReachesTerminalAbsenceAndDeletesLogs(state: 3)",
+          "outcome": "Passed",
+          "duration": "00:00:03.3387395",
+          "start": "2026-10-31T10:22:13.0543538+03:00",
+          "end": "2026-10-31T10:22:24.7755937+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.DeleteCard_FromEveryPersistedState_ReachesTerminalAbsenceAndDeletesLogs(state: 1)",
+          "outcome": "Passed",
+          "duration": "00:00:08.0545732",
+          "start": "2026-10-31T10:21:55.9456760+03:00",
+          "end": "2026-10-31T10:22:13.0499094+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiScenarios.DeleteCard_FromEveryPersistedState_ReachesTerminalAbsenceAndDeletesLogs(state: 2)",
+          "outcome": "Passed",
+          "duration": "00:00:08.6281773",
+          "start": "2026-10-31T10:21:36.6105376+03:00",
+          "end": "2026-10-31T10:21:55.9417969+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiScenarios.cs",
+      "line": 108
+    },
+    {
+      "id": "TC-40",
+      "module": "cards",
+      "requirements": [
+        "FR-22",
+        "FR-24",
+        "FR-27"
+      ],
+      "title": "Неверная оценка и отрицательная длительность",
+      "data": "rating=99,duration=100; rating=0,duration=100; rating=3,duration=−1",
+      "steps": [
+        "Создать Learning-карточку.",
+        "Отправить каждый невалидный review в изолированном тесте.",
+        "Проверить отказ, исходное состояние и пустой журнал."
+      ],
+      "expected": "400; карточка/журнал не изменены.",
+      "method": "Review_InvalidInput_Return400WithoutChangingCardOrJournal",
+      "issue": "DEF-04",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Review_InvalidInput_Return400WithoutChangingCardOrJournal(rating: 99, duration: 100)",
+          "outcome": "Failed",
+          "duration": "00:00:02.3027278",
+          "start": "2026-10-31T10:18:58.4725120+03:00",
+          "end": "2026-10-31T10:19:13.4225311+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Review_InvalidInput_Return400WithoutChangingCardOrJournal(Int32 rating, Int32 duration) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 27\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Review_InvalidInput_Return400WithoutChangingCardOrJournal(rating: 3, duration: -1)",
+          "outcome": "Failed",
+          "duration": "00:00:07.1684907",
+          "start": "2026-10-31T10:18:37.4983910+03:00",
+          "end": "2026-10-31T10:18:53.4438286+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   OK",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Review_InvalidInput_Return400WithoutChangingCardOrJournal(Int32 rating, Int32 duration) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 27\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Review_InvalidInput_Return400WithoutChangingCardOrJournal(rating: 0, duration: 100)",
+          "outcome": "Failed",
+          "duration": "00:00:01.5460067",
+          "start": "2026-10-31T10:18:53.4500354+03:00",
+          "end": "2026-10-31T10:18:58.4692020+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadRequest\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Review_InvalidInput_Return400WithoutChangingCardOrJournal(Int32 rating, Int32 duration) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 27\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 19
+    },
+    {
+      "id": "TC-41",
+      "module": "cards",
+      "requirements": [
+        "FR-24",
+        "NFR-05"
+      ],
+      "title": "Атомарность расписания и журнала при сбое INSERT",
+      "data": "Learning-карточка; тестовый PostgreSQL-триггер отклоняет INSERT в CardReviewLogs",
+      "steps": [
+        "Создать триггер только в временной БД.",
+        "Отправить Easy-review.",
+        "Новым DbContext прочитать карточку и журнал."
+      ],
+      "expected": "500 с безопасной ошибкой; State остаётся Learning, LastReviewedAt=null, журнал пуст: расписание откатилось вместе с журналом.",
+      "method": "Review_JournalInsertFails_RollsBackScheduleAndState",
+      "issue": "DEF-12",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Review_JournalInsertFails_RollsBackScheduleAndState",
+          "outcome": "Failed",
+          "duration": "00:00:06.7909663",
+          "start": "2026-10-31T10:22:09.9101140+03:00",
+          "end": "2026-10-31T10:22:20.8959749+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: Learning\r\nActual:   Review",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Review_JournalInsertFails_RollsBackScheduleAndState() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 170\r\n   at Wordition.Tests.Integration.KnownApiDefects.Review_JournalInsertFails_RollsBackScheduleAndState() in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 172\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 152
+    },
+    {
+      "id": "TC-42",
+      "module": "translation",
+      "requirements": [
+        "FR-25"
+      ],
+      "title": "Перевод ru↔en через HTTP-заглушку",
+      "data": "hello; OriginalLanguage/TargetLanguage=0/1 и 1/0; responseStatus=200",
+      "steps": [
+        "Войти и задать JSON ответа HttpMessageHandler.",
+        "GET /api/v1/translation.",
+        "Проверить перевод, URI, langpair и число запросов."
+      ],
+      "expected": "200; перевод test translation; пары ru|en и en|ru; ровно один запрос к translation.invalid.",
+      "method": "Translation_HttpTransportStub_ReceivesLanguagePairAndReturnsParsedTranslation",
+      "priority": "M",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Translation_HttpTransportStub_ReceivesLanguagePairAndReturnsParsedTranslation(from: 0, to: 1, pair: \"ru|en\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.1839503",
+          "start": "2026-10-31T10:22:37.4130316+03:00",
+          "end": "2026-10-31T10:22:42.1569254+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Translation_HttpTransportStub_ReceivesLanguagePairAndReturnsParsedTranslation(from: 1, to: 0, pair: \"en|ru\")",
+          "outcome": "Passed",
+          "duration": "00:00:01.0059404",
+          "start": "2026-10-31T10:22:32.1236288+03:00",
+          "end": "2026-10-31T10:22:37.4113681+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 170
+    },
+    {
+      "id": "TC-43",
+      "module": "translation",
+      "requirements": [
+        "FR-26",
+        "FR-27"
+      ],
+      "title": "JSON null провайдера даёт безопасный 502",
+      "data": "MyMemory-заглушка возвращает JSON null",
+      "steps": [
+        "Войти; установить External.Body=null как JSON-строку.",
+        "Вызвать Translation и прочитать безопасное тело."
+      ],
+      "expected": "502; тело не содержит Exception.",
+      "method": "Translation_JsonNull_MapsDomainExceptionTo502",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Translation_JsonNull_MapsDomainExceptionTo502",
+          "outcome": "Passed",
+          "duration": "00:00:01.0256543",
+          "start": "2026-10-31T10:22:28.4051821+03:00",
+          "end": "2026-10-31T10:22:32.1215890+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 187
+    },
+    {
+      "id": "TC-44",
+      "module": "translation",
+      "requirements": [
+        "FR-26",
+        "FR-27"
+      ],
+      "title": "HTTP 500, таймаут и повреждённый ответ провайдера",
+      "data": "server / timeout / json / missing-data",
+      "steps": [
+        "Для каждого режима настроить HTTP-заглушку.",
+        "Вызвать GET Translation.",
+        "Проверить HTTP-статус API."
+      ],
+      "expected": "Каждый сбой провайдера нормализован в 502.",
+      "method": "Translation_ProviderFailure_Return502",
+      "issue": "DEF-07",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(failure: \"json\")",
+          "outcome": "Failed",
+          "duration": "00:00:05.3804844",
+          "start": "2026-10-31T10:21:05.7384614+03:00",
+          "end": "2026-10-31T10:21:14.3126439+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadGateway\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(String failure) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 115\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(failure: \"missing-data\")",
+          "outcome": "Failed",
+          "duration": "00:00:05.7906990",
+          "start": "2026-10-31T10:21:26.7148525+03:00",
+          "end": "2026-10-31T10:21:40.0358451+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadGateway\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(String failure) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 115\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(failure: \"timeout\")",
+          "outcome": "Failed",
+          "duration": "00:00:01.1832048",
+          "start": "2026-10-31T10:21:14.3204699+03:00",
+          "end": "2026-10-31T10:21:26.7005937+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadGateway\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(String failure) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 115\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(failure: \"server\")",
+          "outcome": "Failed",
+          "duration": "00:00:03.6550157",
+          "start": "2026-10-31T10:20:55.8146515+03:00",
+          "end": "2026-10-31T10:21:05.7316543+03:00",
+          "message": "Assert.Equal() Failure: Values differ\r\nExpected: BadGateway\r\nActual:   InternalServerError",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_ProviderFailure_Return502(String failure) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 115\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 104
+    },
+    {
+      "id": "TC-45",
+      "module": "translation",
+      "requirements": [
+        "FR-25"
+      ],
+      "title": "Слово передаётся одним параметром q",
+      "data": "a&b / C++ / #tag",
+      "steps": [
+        "Отправить корректно закодированный Word в API.",
+        "Перехватить исходящий URI в HttpMessageHandler.",
+        "Разобрать query через QueryHelpers.ParseQuery."
+      ],
+      "expected": "API=200; q равен исходной строке; ровно два параметра q и langpair.",
+      "method": "Translation_SpecialCharacters_ArePreservedAsOneQueryParameter",
+      "issue": "DEF-08",
+      "priority": "M",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_SpecialCharacters_ArePreservedAsOneQueryParameter(word: \"C++\")",
+          "outcome": "Failed",
+          "duration": "00:00:00.8831986",
+          "start": "2026-10-31T10:20:13.7523389+03:00",
+          "end": "2026-10-31T10:20:24.4943257+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n            ↓ (pos 1)\r\nExpected: \"C++\"\r\nActual:   \"C  \"\r\n            ↑ (pos 1)",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_SpecialCharacters_ArePreservedAsOneQueryParameter(String word) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 132\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_SpecialCharacters_ArePreservedAsOneQueryParameter(word: \"#tag\")",
+          "outcome": "Failed",
+          "duration": "00:00:01.0631584",
+          "start": "2026-10-31T10:20:24.4997576+03:00",
+          "end": "2026-10-31T10:20:30.0470902+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n           ↓ (pos 0)\r\nExpected: \"#tag\"\r\nActual:   \"\"",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_SpecialCharacters_ArePreservedAsOneQueryParameter(String word) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 132\r\n--- End of stack trace from previous location ---"
+        },
+        {
+          "name": "Wordition.Tests.Integration.KnownApiDefects.Translation_SpecialCharacters_ArePreservedAsOneQueryParameter(word: \"a&b\")",
+          "outcome": "Failed",
+          "duration": "00:00:01.4239981",
+          "start": "2026-10-31T10:20:30.0667691+03:00",
+          "end": "2026-10-31T10:20:41.0195845+03:00",
+          "message": "Assert.Equal() Failure: Strings differ\r\n            ↓ (pos 1)\r\nExpected: \"a&b\"\r\nActual:   \"a\"",
+          "stack": "   at Wordition.Tests.Integration.KnownApiDefects.Translation_SpecialCharacters_ArePreservedAsOneQueryParameter(String word) in D:\\Uni\\Sem5\\ВПО\\wordition-api\\tests\\Wordition.Tests\\Integration\\KnownApiDefects.cs:line 132\r\n--- End of stack trace from previous location ---"
+        }
+      ],
+      "status": "Failed",
+      "source": "../../tests/Wordition.Tests/Integration/KnownApiDefects.cs",
+      "line": 123
+    },
+    {
+      "id": "TC-46",
+      "module": "errors",
+      "requirements": [
+        "FR-27"
+      ],
+      "title": "Безопасный структурированный ответ обработчиков ошибок",
+      "data": "NotFound, NotUniqueLogin, Forbidden, BadGateway, общий Exception",
+      "steps": [
+        "Передать исключение соответствующему обработчику с HttpContext.",
+        "Прочитать JSON и HTTP-статус."
+      ],
+      "expected": "Соответствующие 404/409/403/502/500; message/statusCode/traceId присутствуют; внутренние детали общего исключения скрыты.",
+      "method": "ExceptionHandlers_MatchingException_WriteSafeStructuredResponse",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_MatchingException_WriteSafeStructuredResponse(kind: \"duplicate\", status: 409)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0026675",
+          "start": "2026-10-31T10:18:37.7548745+03:00",
+          "end": "2026-10-31T10:18:37.7550910+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_MatchingException_WriteSafeStructuredResponse(kind: \"global\", status: 500)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0050635",
+          "start": "2026-10-31T10:18:37.7482949+03:00",
+          "end": "2026-10-31T10:18:37.7486138+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_MatchingException_WriteSafeStructuredResponse(kind: \"forbidden\", status: 403)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0025304",
+          "start": "2026-10-31T10:18:37.7583440+03:00",
+          "end": "2026-10-31T10:18:37.7586850+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_MatchingException_WriteSafeStructuredResponse(kind: \"not-found\", status: 404)",
+          "outcome": "Passed",
+          "duration": "00:00:00.0041510",
+          "start": "2026-10-31T10:18:37.7517579+03:00",
+          "end": "2026-10-31T10:18:37.7520145+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_MatchingException_WriteSafeStructuredResponse(kind: \"gateway\", status: 502)",
+          "outcome": "Passed",
+          "duration": "00:00:00.2148730",
+          "start": "2026-10-31T10:18:37.4916384+03:00",
+          "end": "2026-10-31T10:18:37.7395625+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 146
+    },
+    {
+      "id": "TC-47",
+      "module": "errors",
+      "requirements": [
+        "FR-27"
+      ],
+      "title": "Неподходящее исключение передаётся следующему обработчику",
+      "data": "Четыре специализированных обработчика; посторонний Exception",
+      "steps": [
+        "Вызвать TryHandleAsync с чужим типом исключения.",
+        "Проверить возвращённый флаг и тело ответа."
+      ],
+      "expected": "false; обработчик не записывает ответ.",
+      "method": "ExceptionHandlers_UnrelatedException_DelegateWithoutWriting",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_UnrelatedException_DelegateWithoutWriting(kind: \"forbidden\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0128517",
+          "start": "2026-10-31T10:18:37.7930912+03:00",
+          "end": "2026-10-31T10:18:37.7933279+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_UnrelatedException_DelegateWithoutWriting(kind: \"duplicate\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0001130",
+          "start": "2026-10-31T10:18:37.7987937+03:00",
+          "end": "2026-10-31T10:18:37.7990009+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_UnrelatedException_DelegateWithoutWriting(kind: \"gateway\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0000719",
+          "start": "2026-10-31T10:18:37.8016869+03:00",
+          "end": "2026-10-31T10:18:37.8018868+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.ExceptionHandlers_UnrelatedException_DelegateWithoutWriting(kind: \"not-found\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0009123",
+          "start": "2026-10-31T10:18:37.7959553+03:00",
+          "end": "2026-10-31T10:18:37.7961832+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 170
+    },
+    {
+      "id": "TC-48",
+      "module": "data",
+      "requirements": [
+        "FR-01",
+        "FR-04",
+        "FR-05"
+      ],
+      "title": "Репозиторий пользователя и каскад refresh",
+      "data": "User repo; новый пользователь, refresh и отсутствующий GUID",
+      "steps": [
+        "Добавить и прочитать User по login/Id.",
+        "Обновить существующего и отсутствующего User.",
+        "Добавить refresh; удалить User.",
+        "Проверить отсутствие User и refresh."
+      ],
+      "expected": "CRUD сохраняется; отсутствующий update не создаёт запись; удаление User удаляет refresh.",
+      "method": "UserRepository_CrudAndAbsentUpdates_PersistsAndCascadesTokens",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.UserRepository_CrudAndAbsentUpdates_PersistsAndCascadesTokens",
+          "outcome": "Passed",
+          "duration": "00:00:01.9400977",
+          "start": "2026-10-31T10:22:56.7061703+03:00",
+          "end": "2026-10-31T10:23:01.3639325+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 234
+    },
+    {
+      "id": "TC-49",
+      "module": "data",
+      "requirements": [
+        "FR-15",
+        "FR-20",
+        "FR-24"
+      ],
+      "title": "Репозитории не вставляют отсутствующие объекты; журнал фильтрует владельца",
+      "data": "Одна reviewed-карточка; чужой UserId; неизвестные GUID",
+      "steps": [
+        "Прочитать журнал своим и чужим UserId.",
+        "Обновить отсутствующую карточку и текст.",
+        "Проверить количество Cards/Texts."
+      ],
+      "expected": "Свой журнал содержит одну запись, чужой пуст; отсутствующие update не вставляют записи.",
+      "method": "Repositories_MissingUpdatesDoNotInsertAndReviewLogsFilterOwner",
+      "priority": "H",
+      "level": "Integration",
+      "results": [
+        {
+          "name": "Wordition.Tests.Integration.ApiIntegrationTests.Repositories_MissingUpdatesDoNotInsertAndReviewLogsFilterOwner",
+          "outcome": "Passed",
+          "duration": "00:00:03.6203130",
+          "start": "2026-10-31T10:23:01.3670523+03:00",
+          "end": "2026-10-31T10:23:07.1658491+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Integration/ApiIntegrationTests.cs",
+      "line": 264
+    },
+    {
+      "id": "TC-50",
+      "module": "texts",
+      "requirements": [
+        "FR-11",
+        "FR-12"
+      ],
+      "title": "Разбор расширений файлов",
+      "data": "Наборы имён из InlineData: поддерживаемые расширения/без расширения",
+      "steps": [
+        "Вызвать FileExtensionValidation для каждого имени.",
+        "Сравнить нормализованное расширение."
+      ],
+      "expected": "Поддерживаемое расширение нормализовано; отсутствие расширения возвращает пустое значение на этом уровне, HTTP-отказ проверяет TC-20.",
+      "method": "FileExtension_SupportedOrAbsent_IsNormalized",
+      "level": "Unit",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.FileExtension_SupportedOrAbsent_IsNormalized(name: \"file.docx\", expected: \".docx\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0073935",
+          "start": "2026-10-31T10:18:37.7839229+03:00",
+          "end": "2026-10-31T10:18:37.7841681+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.FileExtension_SupportedOrAbsent_IsNormalized(name: \"file.TXT\", expected: \".txt\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0000357",
+          "start": "2026-10-31T10:18:37.7898613+03:00",
+          "end": "2026-10-31T10:18:37.7901024+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.FileExtension_SupportedOrAbsent_IsNormalized(name: \"noextension\", expected: \"\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0006496",
+          "start": "2026-10-31T10:18:37.7869064+03:00",
+          "end": "2026-10-31T10:18:37.7871593+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 93
+    },
+    {
+      "id": "TC-51",
+      "module": "texts",
+      "requirements": [
+        "FR-12"
+      ],
+      "title": "Валидатор отклоняет неподдерживаемое расширение",
+      "data": "file.pdf; запрос без File",
+      "steps": [
+        "Вызвать FileExtensionValidation.GetExtension для PDF; отдельно проверить запрос без File."
+      ],
+      "expected": "Для PDF ValidationException; без File возвращается пустое расширение. HTTP-преобразование ошибки проверяется TC-20.",
+      "method": "FileExtension_Unsupported_ThrowsValidationException",
+      "level": "Unit",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.FileExtension_Unsupported_ThrowsValidationException",
+          "outcome": "Passed",
+          "duration": "00:00:00.0010483",
+          "start": "2026-10-31T10:18:38.0794377+03:00",
+          "end": "2026-10-31T10:18:38.0796516+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 104
+    },
+    {
+      "id": "TC-52",
+      "module": "texts",
+      "requirements": [
+        "FR-11"
+      ],
+      "title": "Стратегия TXT и фабрика ридеров",
+      "data": "UTF-8 поток с кириллицей; расширения txt/docx/неподдерживаемое",
+      "steps": [
+        "Прочитать UTF-8 поток TxtReaderStrategy.",
+        "Запросить у фабрики стратегии по расширениям.",
+        "Проверить неподдерживаемый тип."
+      ],
+      "expected": "TXT сохраняет Unicode; выбираются корректные типы стратегий; неизвестный тип отклоняется.",
+      "method": "TxtStrategy_ReadsUtf8AndFactorySelectsReaders",
+      "level": "Unit",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.TxtStrategy_ReadsUtf8AndFactorySelectsReaders",
+          "outcome": "Passed",
+          "duration": "00:00:00.0092660",
+          "start": "2026-10-31T10:18:37.8045932+03:00",
+          "end": "2026-10-31T10:18:37.8048762+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 114
+    },
+    {
+      "id": "TC-53",
+      "module": "translation",
+      "requirements": [
+        "FR-25"
+      ],
+      "title": "Языковые коды и неизвестное значение",
+      "data": "Russian / English / неизвестный enum",
+      "steps": [
+        "Вызвать получение сокращённого кода языка.",
+        "Сравнить объявленные коды и fallback."
+      ],
+      "expected": "ru / en; неизвестное значение использует предусмотренный fallback. Это проверка внутренней функции, не приёмка поддержки произвольного языка API.",
+      "method": "LanguageReduction_UsesDeclaredCodeOrFallsBack",
+      "level": "Unit",
+      "priority": "M",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.LanguageReduction_UsesDeclaredCodeOrFallsBack(value: 99, expected: \"99\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0028347",
+          "start": "2026-10-31T10:18:37.7615718+03:00",
+          "end": "2026-10-31T10:18:37.7618577+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.LanguageReduction_UsesDeclaredCodeOrFallsBack(value: English, expected: \"en\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0009917",
+          "start": "2026-10-31T10:18:37.7810246+03:00",
+          "end": "2026-10-31T10:18:37.7812890+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.TokenFileAndErrorTests.LanguageReduction_UsesDeclaredCodeOrFallsBack(value: Russian, expected: \"ru\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.0011568",
+          "start": "2026-10-31T10:18:37.7648304+03:00",
+          "end": "2026-10-31T10:18:37.7651152+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/TokenFileAndErrorTests.cs",
+      "line": 132
+    },
+    {
+      "id": "TC-54",
+      "module": "auth",
+      "requirements": [
+        "FR-02"
+      ],
+      "title": "Занятый login не сохраняется обработчиком",
+      "data": "Мок возвращает существующего reader",
+      "steps": [
+        "Настроить поиск существующего пользователя.",
+        "Вызвать RegisterCommandHandler.",
+        "Проверить исключение и отсутствие Add/Save."
+      ],
+      "expected": "NotUniqueLoginException; нет добавления и сохранения.",
+      "method": "Register_DuplicateLogin_ThrowsWithoutWriting",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Register_DuplicateLogin_ThrowsWithoutWriting",
+          "outcome": "Passed",
+          "duration": "00:00:00.0176268",
+          "start": "2026-10-31T10:18:39.1920852+03:00",
+          "end": "2026-10-31T10:18:39.2068003+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/AuthTests.cs",
+      "line": 40
+    },
+    {
+      "id": "TC-55",
+      "module": "auth",
+      "requirements": [
+        "FR-03"
+      ],
+      "title": "Обработчик login проверяет пароль и наличие пользователя",
+      "data": "correct / wrong / missing; PasswordHasher",
+      "steps": [
+        "Подготовить пользователя и корректный хеш либо отсутствие пользователя.",
+        "Вызвать LoginCommandHandler с каждым набором.",
+        "Проверить выдачу токенов и записи refresh."
+      ],
+      "expected": "Только correct выдаёт JWT/refresh; wrong/missing не выдают токены и не сохраняют сеанс.",
+      "method": "Login_Credentials_IssuesTokensOnlyForMatchingPassword",
+      "level": "Unit",
+      "priority": "H",
+      "results": [
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Login_Credentials_IssuesTokensOnlyForMatchingPassword(input: \"correct\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.3109599",
+          "start": "2026-10-31T10:18:38.2204038+03:00",
+          "end": "2026-10-31T10:18:38.5277041+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Login_Credentials_IssuesTokensOnlyForMatchingPassword(input: \"missing\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.1825807",
+          "start": "2026-10-31T10:18:38.5318242+03:00",
+          "end": "2026-10-31T10:18:38.7107078+03:00",
+          "message": "",
+          "stack": ""
+        },
+        {
+          "name": "Wordition.Tests.Unit.AuthTests.Login_Credentials_IssuesTokensOnlyForMatchingPassword(input: \"wrong\")",
+          "outcome": "Passed",
+          "duration": "00:00:00.6654844",
+          "start": "2026-10-31T10:18:37.7309534+03:00",
+          "end": "2026-10-31T10:18:38.2165526+03:00",
+          "message": "",
+          "stack": ""
+        }
+      ],
+      "status": "Passed",
+      "source": "../../tests/Wordition.Tests/Unit/AuthTests.cs",
+      "line": 59
+    }
+  ]
+}
